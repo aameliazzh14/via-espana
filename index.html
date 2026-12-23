@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIA ESPAÑA — Travel Agency · Discovered by Amel</title>
+  <style>
+    :root {
+      --bg: #0f241d;
+      --surface: #142e25;
+      --surface-2: #1c3d32;
+      --ink: #f6f2e9;
+      --muted: #b6c9c0;
+      --accent: #e0b463;
+      --terracotta: #c4583c;
+      --emerald-deep: #091712;
+      --btn-bg: #e0b463;
+      --btn-ink: #0d1f19;
+      --line: rgba(224, 180, 99, 0.24);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      padding-bottom: 72px;
+    }
+
+    .promo-bar {
+      background: var(--emerald-deep);
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      font-size: 0.8rem;
+      padding: 9px 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    .promo-btn {
+      background: var(--terracotta);
+      color: #fff;
+      border: none;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    header {
+      background: var(--emerald-deep);
+      padding: 14px 22px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand h1 { font-family: Georgia, serif; font-size: 1.28rem; letter-spacing: 5px; color: var(--ink); }
+    .brand span { font-size: 0.68rem; color: var(--accent); letter-spacing: 1.8px; text-transform: uppercase; font-weight: 600; }
+
+    .nav-links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.84rem; font-weight: 600; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .mini-btn {
+      background: var(--surface-2);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .cart-btn {
+      background: var(--terracotta);
+      color: #fff;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+
+    .container { max-width: 820px; margin: 26px auto; padding: 0 16px; }
+    .section-block { margin-top: 40px; }
+    .section-head { margin-bottom: 16px; }
+    .section-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 5px;
+      display: block;
+    }
+    .section-head h2 { font-family: Georgia, serif; font-size: 1.6rem; font-weight: 500; color: var(--ink); margin-bottom: 5px; }
+    .section-head p { font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 36px 24px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero h2 { font-family: Georgia, serif; font-size: 2rem; font-weight: 500; margin-bottom: 10px; }
+    .hero p { max-width: 640px; margin: 0 auto 20px; color: var(--muted); line-height: 1.75; font-size: 0.94rem; }
+
+    .route-strip {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+      font-size: 0.78rem;
+      color: var(--accent);
+    }
+    .route-strip span {
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    .hero-cta-row { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .hero-cta { background: var(--btn-bg); color: var(--btn-ink); text-decoration: none; padding: 11px 24px; border-radius: 999px; font-size: 0.88rem; font-weight: 700; }
+    .hero-cta.secondary { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+
+    .stack-list { display: flex; flex-direction: column; gap: 12px; }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 20px;
+    }
+    .info-card .card-kicker { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); font-weight: 700; margin-bottom: 4px; display: block; }
+    .info-card h3 { font-family: Georgia, serif; font-size: 1.06rem; margin-bottom: 6px; color: var(--accent); }
+    .info-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.65; }
+
+    .culinary-photo {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 12px;
+      border: 1px solid var(--line);
+      display: block;
+    }
+
+    .market-toolbar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .search-input, .sort-select, .form-input, .form-textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--surface-2);
+      color: var(--ink);
+      font-size: 0.88rem;
+      font-family: inherit;
+    }
+
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .filter-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    .filter-btn.active, .filter-btn:hover { background: var(--btn-bg); color: var(--btn-ink); border-color: var(--btn-bg); font-weight: 700; }
+
+    .product-grid { display: flex; flex-direction: column; gap: 20px; }
+
+    .card {
+      background: var(--surface);
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-frame {
+      background: var(--surface-2);
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .promo-chip {
+      position: absolute; top: 12px; left: 12px;
+      background: var(--emerald-deep); color: var(--ink);
+      border: 1px solid var(--accent);
+      font-size: 0.72rem; padding: 4px 11px; border-radius: 999px; font-weight: 600;
+    }
+
+    .mini-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 12px 16px 0; }
+    .thumb-btn {
+      border: 1px solid var(--line); background: var(--surface-2); border-radius: 10px;
+      padding: 8px 6px; font-size: 0.76rem; color: var(--muted); cursor: pointer;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .thumb-btn.active { border-color: var(--accent); color: var(--ink); font-weight: 700; }
+
+    .card-body { padding: 16px 18px 20px; display: flex; flex-direction: column; }
+    .top-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--accent); font-weight: 700; }
+    .wish-btn { background: none; border: none; font-size: 1.08rem; cursor: pointer; color: var(--muted); }
+    .wish-btn.active { color: var(--terracotta); }
+
+    .card-title { font-family: Georgia, serif; font-size: 1.2rem; font-weight: 600; margin-bottom: 6px; }
+    .card-route { font-size: 0.82rem; color: var(--accent); margin-bottom: 10px; }
+
+    .meta-pills { display: flex; flex-direction: column; gap: 4px; font-size: 0.83rem; color: var(--muted); margin-bottom: 12px; }
+    .meta-pills strong { color: var(--ink); }
+    .hotel-sub { font-size: 0.79rem; padding-left: 8px; border-left: 2px solid var(--line); }
+
+    .option-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; font-size: 0.82rem; color: var(--muted); }
+    .option-field { display: flex; flex-direction: column; gap: 4px; }
+    .option-field select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--ink); background: var(--surface-2); font-size: 0.84rem; }
+
+    .card-price { font-size: 1.08rem; font-weight: 700; color: var(--accent); margin-bottom: 12px; }
+    .card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .add-btn { background: var(--btn-bg); color: var(--btn-ink); border: none; padding: 11px 14px; border-radius: 10px; font-weight: 700; cursor: pointer; }
+    .detail-btn { background: transparent; color: var(--ink); border: 1px solid var(--line); padding: 11px 14px; border-radius: 10px; font-weight: 600; cursor: pointer; }
+
+    .history-box {
+      background: var(--surface-2); border-left: 3px solid var(--accent);
+      padding: 10px 12px; border-radius: 8px; font-size: 0.84rem; color: var(--muted);
+      line-height: 1.6; margin-bottom: 12px;
+    }
+
+    .contact-form { display: flex; flex-direction: column; gap: 10px; }
+    .contact-form label, .booking-form label { font-size: 0.8rem; font-weight: 600; color: var(--ink); display: block; margin-bottom: 4px; }
+    .contact-list { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: var(--muted); }
+    .contact-list strong { color: var(--ink); }
+
+    footer {
+      max-width: 820px; margin: 40px auto 0; padding: 20px 16px;
+      border-top: 1px solid var(--line);
+      display: flex; flex-direction: column; gap: 4px;
+      font-size: 0.82rem; color: var(--muted);
+    }
+
+    .modal-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.72); display: none; justify-content: center; align-items: center; z-index: 50; padding: 16px; }
+    .modal-overlay.show { display: flex; }
+    .modal { background: var(--surface); width: 100%; max-width: 540px; border-radius: 18px; padding: 22px; max-height: 90vh; display: flex; flex-direction: column; border: 1px solid var(--line); }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 12px; }
+    .close-btn { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--muted); }
+    .modal-body-scroll { overflow-y: auto; padding-right: 4px; }
+    .itin-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; font-size: 0.86rem; color: var(--muted); }
+    .itin-list li { background: var(--surface-2); padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line); }
+    .cart-items { overflow-y: auto; max-height: 220px; margin-bottom: 12px; }
+    .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px dashed var(--line); gap: 8px; }
+    .qty-box { display: flex; align-items: center; gap: 6px; }
+    .qty-btn { width: 24px; height: 24px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font-weight: 700; cursor: pointer; }
+    .voucher-row { display: flex; gap: 8px; margin-bottom: 12px; }
+    .voucher-row input { flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font-size: 0.84rem; }
+    .booking-form { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; padding-top: 8px; border-top: 1px dashed var(--line); }
+    .cart-summary { font-size: 0.88rem; color: var(--muted); margin-bottom: 12px; display: flex; flex-direction: column; gap: 4px; }
+    .cart-total { display: flex; justify-content: space-between; font-size: 1.05rem; font-weight: 700; color: var(--ink); padding-top: 6px; border-top: 1px solid var(--line); }
+    .checkout-btn { width: 100%; background: var(--terracotta); color: #fff; border: none; padding: 12px; border-radius: 10px; font-weight: 700; cursor: pointer; }
+    .empty-msg { text-align: center; color: var(--muted); padding: 20px 0; }
+    .quick-img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; margin-bottom: 10px; border: 1px solid var(--line); display: block; }
+
+    .toast {
+      position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px);
+      background: var(--emerald-deep); color: var(--ink); border: 1px solid var(--line);
+      padding: 10px 18px; border-radius: 999px; font-size: 0.85rem; font-weight: 700;
+      opacity: 0; pointer-events: none; transition: all 0.25s ease; z-index: 80;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 560px) {
+      .option-row, .card-actions { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="promo-bar">
+    <span id="promo-text">VIA ESPAÑA — Rencana trip Spanyol: hotel, AVE &amp; jalur pesawat (potongan 15% multi-kota).</span>
+    <button class="promo-btn" onclick="salinKode()">VIAESPANA15</button>
+  </div>
+
+  <header>
+    <div class="brand">
+      <h1>VIA ESPAÑA</h1>
+      <span id="brand-sub">TRAVEL AGENCY · DISCOVERED BY AMEL</span>
+    </div>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#katalog">Packages</a>
+      <a href="#kuliner">Kuliner</a>
+      <a href="#guide">Guide</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="mini-btn" id="lang-toggle" onclick="gantiBahasa()">EN</button>
+      <button class="cart-btn" id="cart-btn" onclick="bukaKeranjang()">Booking (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-badge" id="hero-badge">Spain Trip Planner · Emerald Gold</div>
+      <h2 id="hero-title">Discover the Beauty of Spain.</h2>
+      <p id="hero-desc">
+        Biro perjalanan editorial untuk menyusun trip Spanyol: pilih kota &amp; hotel, cek jalur pesawat ke Madrid/Barcelona, lalu sambungkan kereta cepat AVE atau kuliner lokal.
+      </p>
+      <div class="route-strip">
+        <span>CGK → MAD / BCN</span>
+        <span>AVE ~2,5 Jam</span>
+        <span>10 Paket Kota &amp; Pantai</span>
+      </div>
+      <div class="hero-cta-row">
+        <a href="#katalog" class="hero-cta" id="hero-cta">Lihat Paket</a>
+        <a href="#guide" class="hero-cta secondary">Jalur Pesawat &amp; AVE</a>
+      </div>
+    </section>
+
+    <section id="katalog" class="section-block">
+      <div class="section-head">
+        <span class="section-eyebrow">Packages</span>
+        <h2>Curated Spain Itineraries</h2>
+        <p>Tiap kartu punya 3 tab foto persegi: Hotel, Kamar &amp; Suite, dan Destinasi.</p>
+      </div>
+
+      <div class="market-toolbar">
+        <input type="text" id="search-input" class="search-input" placeholder="Cari Madrid, Barcelona, Seville, Granada, pantai, tapas..." oninput="renderPaket()" />
+        <select id="sort-select" class="sort-select" onchange="renderPaket()">
+          <option value="default" selected>Urutkan Estimasi</option>
+          <option value="low">Estimasi: Terendah</option>
+          <option value="high">Estimasi: Tertinggi</option>
+        </select>
+        <button class="mini-btn" id="view-toggle-btn" onclick="toggleViewMode()">Detail: Lengkap</button>
+      </div>
+
+      <div class="filters" id="dest-filters"></div>
+      <section class="product-grid" id="catalog-list"></section>
+    </section>
+
+    <section id="kuliner" class="section-block">
+      <div class="section-head">
+        <span class="section-eyebrow">Culinary</span>
+        <h2>Kuliner Khas Spanyol</h2>
+        <p>Tiga rasa utama yang paling gampang bikin kangen.</p>
+      </div>
+      <div class="stack-list">
+        <div class="info-card">
+          <img id="cul-tapas" class="culinary-photo" alt="Tapas dan Bodega Spanyol" />
+          <span class="card-kicker">Madrid &amp; Seville</span>
+          <h3>Tapas, Jamón Ibérico &amp; Bodega</h3>
+          <p>Tortilla española, croquetas, keju manchego, dan irisan jamón untuk teman sore.</p>
+        </div>
+        <div class="info-card">
+          <img id="cul-paella" class="culinary-photo" alt="Paella Pesisir Spanyol" />
+          <span class="card-kicker">Barcelona &amp; Valencia</span>
+          <h3>Paella &amp; Chiringuito Seafood</h3>
+          <p>Nasi saffron dengan seafood segar yang paling pas disantap dekat pantai.</p>
+        </div>
+        <div class="info-card">
+          <img id="cul-churros" class="culinary-photo" alt="Churros con Chocolate" />
+          <span class="card-kicker">Morning &amp; Late Night</span>
+          <h3>Churros con Chocolate</h3>
+          <p>Camilan renyah dengan cokelat kental sebelum atau sesudah jalan kaki.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide" class="section-block">
+      <div class="section-head">
+        <span class="section-eyebrow">Guide</span>
+        <h2>Jalur Pesawat, AVE &amp; Catatan</h2>
+        <p>Ringkasan praktis sebelum berangkat.</p>
+      </div>
+      <div class="stack-list">
+        <div class="info-card">
+          <span class="card-kicker">Flights &amp; Rail</span>
+          <h3>Jalur Udara &amp; Kereta Cepat AVE</h3>
+          <p>Dari Jakarta (CGK) umumnya 1–2 transit ke <strong>Madrid (MAD)</strong> atau <strong>Barcelona (BCN)</strong>. Antar-kota pakai AVE (±2,5 jam) atau penerbangan domestik ke Mallorca/Andalusia.</p>
+        </div>
+        <div class="info-card">
+          <span class="card-kicker">Best Time &amp; Dining</span>
+          <h3>Musim &amp; Ritme Makan</h3>
+          <p>April–Juni &amp; September–Oktober paling nyaman. Makan siang sekitar 14.00, makan malam mulai 20.30.</p>
+        </div>
+        <div class="info-card">
+          <span class="card-kicker">Heritage</span>
+          <h3>Jejak Moorish di Spanyol</h3>
+          <p>Mezquita-Catedral de Córdoba, Cristo de la Luz di Toledo, Alhambra, dan Real Alcázar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block">
+      <div class="section-head">
+        <span class="section-eyebrow">Contact</span>
+        <h2>Konsultasi Perjalanan</h2>
+        <p>Kirim rencana singkatmu—kami bantu sesuaikan kota, jalur pesawat, dan hotel.</p>
+      </div>
+      <div class="stack-list">
+        <div class="info-card">
+          <ul class="contact-list">
+            <li><strong>Email:</strong> hola@viaespana-amel.demo</li>
+            <li><strong>Instagram:</strong> @viaespana.byamel</li>
+            <li><strong>WhatsApp:</strong> +62 812-0000-2026</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <form class="contact-form" onsubmit="kirimPesan(event)">
+            <div>
+              <label for="c-name">Nama Lengkap</label>
+              <input id="c-name" class="form-input" type="text" placeholder="Contoh: Amalia" required />
+            </div>
+            <div>
+              <label for="c-email">Email</label>
+              <input id="c-email" class="form-input" type="email" placeholder="nama@email.com" required />
+            </div>
+            <div>
+              <label for="c-msg">Catatan</label>
+              <textarea id="c-msg" class="form-textarea" rows="3" placeholder="Misal: Madrid + Seville + AVE, 2 orang..." required></textarea>
+            </div>
+            <button type="submit" class="checkout-btn">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span><strong>VIA ESPAÑA</strong> — ¡Buen viaje! · Discovered by Amel</span>
+    <span id="footer-note">Estimasi Rp paket darat &amp; hotel (tiket pesawat opsional sesuai rute)</span>
+  </footer>
+
+  <div class="modal-overlay" id="cart-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="cart-title">Booking &amp; Rencana Perjalanan</h3>
+        <button class="close-btn" onclick="tutupKeranjang()">&times;</button>
+      </div>
+      <div class="modal-body-scroll">
+        <div class="cart-items" id="cart-items"></div>
+        <div class="voucher-row">
+          <input type="text" id="voucher-input" placeholder="Kode voucher (VIAESPANA15)" />
+          <button class="mini-btn" id="apply-voucher-btn" onclick="pakaiVoucher()">Pakai</button>
+        </div>
+        <div class="booking-form">
+          <div>
+            <label for="b-name">Nama Tamu Utama</label>
+            <input id="b-name" class="form-input" type="text" placeholder="Nama sesuai paspor" />
+          </div>
+          <div>
+            <label for="b-contact">Email / WhatsApp</label>
+            <input id="b-contact" class="form-input" type="text" placeholder="email@domain.com atau +62..." />
+          </div>
+          <div>
+            <label for="b-date">Estimasi Tanggal Berangkat</label>
+            <input id="b-date" class="form-input" type="date" />
+          </div>
+        </div>
+        <div class="cart-summary">
+          <div style="display:flex;justify-content:space-between;"><span id="lbl-subtotal">Subtotal</span><span id="cart-subtotal">Rp 0</span></div>
+          <div style="display:flex;justify-content:space-between;"><span id="lbl-discount">Diskon</span><span id="cart-discount">-Rp 0</span></div>
+          <div class="cart-total"><span id="lbl-total">Estimasi Total:</span><span id="cart-total-price">Rp 0</span></div>
+        </div>
+        <button class="checkout-btn" id="checkout-btn" onclick="checkout()">Konfirmasi Booking</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="detail-modal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="detail-title">Detail Destinasi</h3>
+        <button class="close-btn" onclick="tutupDetail()">&times;</button>
+      </div>
+      <div class="modal-body-scroll">
+        <img id="detail-img" class="quick-img" src="" alt="" />
+        <div class="tag" id="detail-tag"></div>
+        <div class="meta-pills" id="detail-meta" style="margin-top:8px;"></div>
+        <div class="history-box" id="detail-history"></div>
+        <ul class="itin-list" id="detail-itin"></ul>
+        <button class="checkout-btn" id="detail-add-btn">Tambah ke Booking</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const PLACEHOLDER_IMG = (label) => "data:image/svg+xml;utf8," + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+        <rect width="800" height="800" fill="#1c3d32"/>
+        <text x="50%" y="47%" dominant-baseline="middle" text-anchor="middle" fill="#f6f2e9" font-family="Georgia,serif" font-size="34">VIA ESPAÑA</text>
+        <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#e0b463" font-family="Segoe UI,sans-serif" font-size="24">${label}</text>
+      </svg>`
+    );
+
+    const FOTO_KULINER = {
+      tapas: ["img/tapas.jpg"],
+      paella: ["img/paella.jpg"],
+      churros: ["img/churros.jpg"]
+    };
+
+    let lang = "id";
+    let filterDest = "Semua";
+    let modeCompact = false;
+    let keranjang = [];
+    let wishlist = [];
+    let voucherAktif = false;
+    const aktifFoto = {};
+
+    const destinations = [
+      "Semua", "Tersimpan", "Madrid", "Barcelona", "Seville", "Granada",
+      "Córdoba", "Valencia", "Toledo", "San Sebastián",
+      "Pantai", "Kultur", "Kuliner"
+    ];
+
+    const staycationOpsi = [
+      { idLabel: "3H2M · Deluxe Room", enLabel: "3D2N · Deluxe Room", mult: 1.0 },
+      { idLabel: "4H3M · Junior Suite", enLabel: "4D3N · Junior Suite", mult: 1.28 },
+      { idLabel: "5H4M · Grand Suite", enLabel: "5D4N · Grand Suite", mult: 1.6 }
+    ];
+
+    const I18N = {
+      id: {
+        promo: "VIA ESPAÑA — Rencana trip Spanyol: hotel, AVE & jalur pesawat (potongan 15% multi-kota).",
+        subtitle: "TRAVEL AGENCY · DISCOVERED BY AMEL",
+        cartBtn: (n) => `Booking (<span id="cart-count">${n}</span>)`,
+        badge: "Spain Trip Planner · Emerald Gold",
+        heroTitle: "Discover the Beauty of Spain.",
+        heroDesc: "Biro perjalanan editorial untuk menyusun trip Spanyol: pilih kota & hotel, cek jalur pesawat ke Madrid/Barcelona, lalu sambungkan kereta cepat AVE atau kuliner lokal.",
+        cta: "Lihat Paket",
+        searchPh: "Cari Madrid, Barcelona, Seville, Granada, pantai, tapas...",
+        sortDefault: "Urutkan Estimasi",
+        sortLow: "Estimasi: Terendah",
+        sortHigh: "Estimasi: Tertinggi",
+        viewCompact: "Detail: Ringkas",
+        viewFlow: "Detail: Lengkap",
+        all: "Semua",
+        saved: "Tersimpan",
+        filterLabels: { Pantai: "Pantai", Kultur: "Kultur", Kuliner: "Kuliner" },
+        stayLabel: "Staycation & Suite",
+        paxLabel: "Jumlah Tamu",
+        addPlan: "+ Booking",
+        itinerary: "Itinerary",
+        hotelLbl: "Hotel:",
+        areaLbl: "Area & Kamar:",
+        restoLbl: "Kuliner:",
+        flightLbl: "Jalur Udara:",
+        historyLbl: "Warisan:",
+        cartTitle: "Booking & Rencana Perjalanan",
+        voucherPh: "Kode voucher (VIAESPANA15)",
+        applyBtn: "Pakai",
+        subtotal: "Subtotal",
+        discount: "Diskon",
+        total: "Estimasi Total:",
+        checkout: "Konfirmasi Booking",
+        emptyCart: "Belum ada paket di daftar booking.",
+        copied: "Voucher VIAESPANA15 disalin.",
+        voucherOk: "Voucher VIAESPANA15 aktif (15%).",
+        voucherErr: "Gunakan kode VIAESPANA15.",
+        added: (dest, stay) => `${dest} (${stay}) masuk booking.`,
+        needItem: "Pilih minimal satu paket dulu.",
+        booked: (nama, total) => `¡Gracias, ${nama}! Booking tercatat.\nEstimasi total: ${total}`,
+        footer: "Estimasi Rp paket darat & hotel (tiket pesawat opsional sesuai rute)"
+      },
+      en: {
+        promo: "VIA ESPAÑA — Spain trip planner: hotels, AVE rail & flights (15% off multi-city).",
+        subtitle: "TRAVEL AGENCY · DISCOVERED BY AMEL",
+        cartBtn: (n) => `Booking (<span id="cart-count">${n}</span>)`,
+        badge: "Spain Trip Planner · Emerald Gold",
+        heroTitle: "Discover the Beauty of Spain.",
+        heroDesc: "Editorial trip planner for Spain: pick cities & hotels, check MAD/BCN flight routes, and connect AVE rail or local dining.",
+        cta: "Explore Packages",
+        searchPh: "Search Madrid, Barcelona, Seville, Granada, coast, tapas...",
+        sortDefault: "Sort Estimate",
+        sortLow: "Estimate: Low to High",
+        sortHigh: "Estimate: High to Low",
+        viewCompact: "Detail: Compact",
+        viewFlow: "Detail: Full",
+        all: "All",
+        saved: "Saved",
+        filterLabels: { Pantai: "Coast", Kultur: "Culture", Kuliner: "Culinary" },
+        stayLabel: "Staycation & Suite",
+        paxLabel: "Guests",
+        addPlan: "+ Booking",
+        itinerary: "Itinerary",
+        hotelLbl: "Hotel:",
+        areaLbl: "Area & Room:",
+        restoLbl: "Dining:",
+        flightLbl: "Flight Route:",
+        historyLbl: "Heritage:",
+        cartTitle: "Booking & Trip Planner",
+        voucherPh: "Voucher code (VIAESPANA15)",
+        applyBtn: "Apply",
+        subtotal: "Subtotal",
+        discount: "Discount",
+        total: "Estimated Total:",
+        checkout: "Confirm Booking",
+        emptyCart: "No packages in your booking list yet.",
+        copied: "Voucher VIAESPANA15 copied.",
+        voucherOk: "Voucher VIAESPANA15 applied (15%).",
+        voucherErr: "Use code VIAESPANA15.",
+        added: (dest, stay) => `${dest} (${stay}) added to booking.`,
+        needItem: "Please select at least one package first.",
+        booked: (nama, total) => `¡Gracias, ${nama}! Booking saved.\nEstimated total: ${total}`,
+        footer: "Initial Rp land & hotel estimates (optional flights by route)"
+      }
+    };
+
+    const paket = [
+      {
+        id: 1, dest: "Madrid", tags: ["Madrid", "Kultur", "Kuliner"], badge: "MAD Gateway",
+        nama: "Santiago Bernabéu & Madrid Royal Stay",
+        hotel: "Rosewood Villa Magna", hotelArea: "Salamanca", hotelAreaEn: "Salamanca",
+        roomType: "Deluxe Room", roomTypeEn: "Deluxe Room",
+        restoran: "Azotea del Círculo · Casa Revuelta",
+        jalurPesawat: "CGK → MAD (1–2 transit)",
+        sejarah: "Tur Stadion Santiago Bernabéu, Palacio Real, serta tortilla española & churros.",
+        sejarahEn: "Santiago Bernabéu tour, Palacio Real, plus tortilla española & churros.",
+        hargaDasar: 18500000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel madrid.jpg", "img/hotel-madrid.jpg", "img/bernabue.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar madrid.jpg", "img/kamar-madrid.jpg"] },
+          { label: "Destinasi", srcs: ["img/bernabue.jpg", "img/gran via.jpg"] }
+        ],
+        itinerary: ["Hari 1: Tiba di MAD & check-in.", "Hari 2: Bernabéu & Prado.", "Hari 3: Palacio Real & check-out."],
+        itineraryEn: ["Day 1: Arrive at MAD & check-in.", "Day 2: Bernabéu & Prado.", "Day 3: Royal Palace & check-out."]
+      },
+      {
+        id: 2, dest: "Barcelona", tags: ["Barcelona", "Kultur", "Kuliner"], badge: "BCN Gateway",
+        nama: "Spotify Camp Nou & Gaudí Masterpiece",
+        hotel: "Grand Hyatt Barcelona", hotelArea: "Les Corts", hotelAreaEn: "Les Corts",
+        roomType: "Junior Suite", roomTypeEn: "Junior Suite",
+        restoran: "El Nacional · Barceloneta",
+        jalurPesawat: "CGK → BCN (1–2 transit)",
+        sejarah: "Camp Nou & Barça Museum, arsitektur Gaudí, serta seafood paella.",
+        sejarahEn: "Camp Nou & Barça Museum, Gaudí architecture, plus seafood paella.",
+        hargaDasar: 19200000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel barcelona.jpg", "img/hotel-barcelona.jpg", "img/camp nou.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar barcelona.jpg", "img/kamar-barcelona.jpg"] },
+          { label: "Destinasi", srcs: ["img/camp nou.jpg", "img/park guell.jpg"] }
+        ],
+        itinerary: ["Hari 1: Tiba di BCN & check-in.", "Hari 2: Camp Nou & Sagrada Família.", "Hari 3: Park Güell & check-out."],
+        itineraryEn: ["Day 1: Arrive at BCN & check-in.", "Day 2: Camp Nou & Sagrada Família.", "Day 3: Park Güell & check-out."]
+      },
+      {
+        id: 8, dest: "Pantai", tags: ["Pantai", "Kuliner"], badge: "PMI / Coast",
+        nama: "Costa Brava & Mallorca Escape",
+        hotel: "Belmond La Residencia", hotelArea: "Deià Cove", hotelAreaEn: "Deià Cove",
+        roomType: "Junior Suite", roomTypeEn: "Junior Suite",
+        restoran: "Ca's Patró March · Sa Punta",
+        jalurPesawat: "BCN → PMI (~1 jam)",
+        sejarah: "Teluk jernih Costa Brava, pantai Mallorca, dan seafood tepi laut.",
+        sejarahEn: "Costa Brava coves, Mallorca beaches, and seaside seafood.",
+        hargaDasar: 21400000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel mallorca.jpg", "img/hotel-mallorca.jpg", "img/costa brava.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar mallorca.jpg", "img/kamar-mallorca.jpg"] },
+          { label: "Destinasi", srcs: ["img/costa brava.jpg", "img/mallorca.jpg"] }
+        ],
+        itinerary: ["Hari 1: Penerbangan BCN–PMI.", "Hari 2: Boat hop ke cala.", "Hari 3: Sarapan pantai & check-out."],
+        itineraryEn: ["Day 1: BCN–PMI flight.", "Day 2: Cove boat hop.", "Day 3: Seaside breakfast & check-out."]
+      },
+      {
+        id: 9, dest: "Kuliner", tags: ["Kuliner", "Madrid", "Barcelona"], badge: "MAD + AVE → BCN",
+        nama: "Madrid & Barcelona Tapas Trail",
+        hotel: "Urso Hotel & Spa", hotelArea: "Justicia", hotelAreaEn: "Justicia",
+        roomType: "Deluxe Room", roomTypeEn: "Deluxe Room",
+        restoran: "Casa Revuelta · Bodega Santa Cruz",
+        jalurPesawat: "Masuk MAD, keluar BCN",
+        sejarah: "Jamón ibérico, paella pesisir, pintxos, dan churros con chocolate.",
+        sejarahEn: "Jamón ibérico, coastal paella, pintxos, and churros con chocolate.",
+        hargaDasar: 20100000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel kuliner.jpg", "img/hotel-kuliner.jpg", "img/tapas.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar kuliner.jpg", "img/kamar-kuliner.jpg"] },
+          { label: "Destinasi", srcs: ["img/tapas.jpg", "img/churros.jpg"] }
+        ],
+        itinerary: ["Hari 1: Tapas walk Madrid.", "Hari 2: AVE ke Barcelona.", "Hari 3: Churros & check-out."],
+        itineraryEn: ["Day 1: Madrid tapas walk.", "Day 2: AVE to Barcelona.", "Day 3: Churros & check-out."]
+      },
+      {
+        id: 6, dest: "Seville", tags: ["Seville", "Kultur", "Kuliner"], badge: "AVE ~2,5 Jam",
+        nama: "Seville Alcázar & Flamenco Edit",
+        hotel: "Hotel Alfonso XIII", hotelArea: "Santa Cruz", hotelAreaEn: "Santa Cruz",
+        roomType: "Junior Suite", roomTypeEn: "Junior Suite",
+        restoran: "El Rinconcillo",
+        jalurPesawat: "MAD → SVQ (AVE / flight)",
+        sejarah: "Real Alcázar, flamenco, serta tapas di bodega tertua Seville.",
+        sejarahEn: "Real Alcázar, flamenco, and tapas at Seville's oldest bodegas.",
+        hargaDasar: 17200000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel seville.jpg", "img/hotel-seville.jpg", "img/alcazar.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar seville.jpg", "img/kamar-seville.jpg"] },
+          { label: "Destinasi", srcs: ["img/alcazar.jpg", "img/triana.jpg"] }
+        ],
+        itinerary: ["Hari 1: AVE ke Seville.", "Hari 2: Alcázar & flamenco.", "Hari 3: Tapas Triana & check-out."],
+        itineraryEn: ["Day 1: AVE to Seville.", "Day 2: Alcázar & flamenco.", "Day 3: Triana tapas & check-out."]
+      },
+      {
+        id: 7, dest: "Granada", tags: ["Granada", "Kultur", "Kuliner"], badge: "GRX / Rail",
+        nama: "Granada Alhambra & Albaicín Edit",
+        hotel: "Parador de Granada", hotelArea: "Sabika Hill", hotelAreaEn: "Sabika Hill",
+        roomType: "Deluxe Room", roomTypeEn: "Deluxe Room",
+        restoran: "Mirador de Morayma",
+        jalurPesawat: "MAD/BCN → GRX",
+        sejarah: "Benteng Nasrid Alhambra, Albaicín, dan tapas sore hari.",
+        sejarahEn: "Nasrid Alhambra, Albaicín, and evening tapas.",
+        hargaDasar: 16800000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel granada.jpg", "img/hotel-granada.jpg", "img/generalife granada.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar granada.jpg", "img/kamar-granada.jpg"] },
+          { label: "Destinasi", srcs: ["img/generalife granada.jpg", "img/plaza espana.jpg"] }
+        ],
+        itinerary: ["Hari 1: Check-in Granada.", "Hari 2: Alhambra & Generalife.", "Hari 3: Albaicín & check-out."],
+        itineraryEn: ["Day 1: Granada check-in.", "Day 2: Alhambra & Generalife.", "Day 3: Albaicín & check-out."]
+      },
+      {
+        id: 10, dest: "Córdoba", tags: ["Córdoba", "Kultur", "Kuliner"], badge: "AVE Stop",
+        nama: "Córdoba Mezquita & Patio Edit",
+        hotel: "Hotel Hospes Palacio del Bailío", hotelArea: "Judería", hotelAreaEn: "Judería",
+        roomType: "Junior Suite", roomTypeEn: "Junior Suite",
+        restoran: "Bodegas Mezquita",
+        jalurPesawat: "Via MAD / SVQ (AVE)",
+        sejarah: "Mezquita-Catedral de Córdoba, Jembatan Romawi, dan patio bunga.",
+        sejarahEn: "Mezquita-Catedral, Roman Bridge, and flower patios.",
+        hargaDasar: 17500000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel cordoba.jpg", "img/hotel-cordoba.jpg", "img/masjid cordoba.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar cordoba.jpg", "img/kamar-cordoba.jpg"] },
+          { label: "Destinasi", srcs: ["img/masjid cordoba.jpg", "img/cordoba-bridge.jpg"] }
+        ],
+        itinerary: ["Hari 1: Check-in & Jembatan Romawi.", "Hari 2: Mezquita & Judería.", "Hari 3: Patio breakfast & lanjut."],
+        itineraryEn: ["Day 1: Check-in & Roman Bridge.", "Day 2: Mezquita & Judería.", "Day 3: Patio breakfast & continue."]
+      },
+      {
+        id: 11, dest: "Valencia", tags: ["Valencia", "Pantai", "Kuliner"], badge: "VLC / Rail",
+        nama: "Valencia Paella & Turia Coast",
+        hotel: "Only YOU Hotel Valencia", hotelArea: "Ciutat Vella", hotelAreaEn: "Ciutat Vella",
+        roomType: "Deluxe Room", roomTypeEn: "Deluxe Room",
+        restoran: "Casa Carmela",
+        jalurPesawat: "MAD/BCN → VLC",
+        sejarah: "Kota asal paella autentik, taman Turia, dan pantai Valencia.",
+        sejarahEn: "Birthplace of paella, Turia gardens, and Valencia coast.",
+        hargaDasar: 17900000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel valencia.jpg", "img/hotel-valencia.jpg", "img/valencia-arts.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar valencia.jpg", "img/kamar-valencia.jpg"] },
+          { label: "Destinasi", srcs: ["img/valencia-arts.jpg", "img/paella.jpg"] }
+        ],
+        itinerary: ["Hari 1: Check-in & paella.", "Hari 2: Turia & pantai.", "Hari 3: Kopi & check-out."],
+        itineraryEn: ["Day 1: Check-in & paella.", "Day 2: Turia & coast.", "Day 3: Coffee & check-out."]
+      },
+      {
+        id: 12, dest: "Toledo", tags: ["Toledo", "Kultur"], badge: "Base MAD",
+        nama: "Toledo Old Town & Cristo de la Luz",
+        hotel: "Parador de Toledo", hotelArea: "Mirador del Valle", hotelAreaEn: "Mirador del Valle",
+        roomType: "Deluxe Room", roomTypeEn: "Deluxe Room",
+        restoran: "Restaurante Adolfo",
+        jalurPesawat: "Base MAD (~35 mnt)",
+        sejarah: "Kota bukit bersejarah dengan Cristo de la Luz dan katedral gotik.",
+        sejarahEn: "Hilltop city with Cristo de la Luz and Gothic landmarks.",
+        hargaDasar: 16400000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel toledo.jpg", "img/hotel-toledo.jpg", "img/toledo.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar toledo.jpg", "img/kamar-toledo.jpg"] },
+          { label: "Destinasi", srcs: ["img/toledo.jpg", "img/masjid toledo.jpg"] }
+        ],
+        itinerary: ["Hari 1: Check-in Toledo.", "Hari 2: Cristo de la Luz & kota tua.", "Hari 3: Sarapan & kembali."],
+        itineraryEn: ["Day 1: Toledo check-in.", "Day 2: Cristo de la Luz & old town.", "Day 3: Breakfast & return."]
+      },
+      {
+        id: 13, dest: "San Sebastián", tags: ["San Sebastián", "Pantai", "Kuliner"], badge: "EAS / BIO",
+        nama: "San Sebastián La Concha & Pintxos",
+        hotel: "Hotel Maria Cristina", hotelArea: "La Concha", hotelAreaEn: "La Concha",
+        roomType: "Junior Suite", roomTypeEn: "Junior Suite",
+        restoran: "Ganbara · La Viña",
+        jalurPesawat: "MAD/BCN → EAS / BIO",
+        sejarah: "Teluk La Concha dan budaya pintxos di Parte Vieja.",
+        sejarahEn: "La Concha bay and pintxos in Parte Vieja.",
+        hargaDasar: 20800000,
+        galeri: [
+          { label: "Foto Hotel", srcs: ["img/hotel sensabastian.jpg", "img/hotel sensabastian.jpg", "img/hotel sensabastian.jpg", "img/la-concha.jpg"] },
+          { label: "Kamar & Suite", srcs: ["img/kamar sensabastian.jpg", "img/kamar sensabastian.jpg", "img/kamar sensabastian.jpg"] },
+          { label: "Destinasi", srcs: ["img/la-concha.jpg", "img/la concha.jpg", "img/paella.jpg"] }
+        ],
+        itinerary: ["Hari 1: Check-in La Concha.", "Hari 2: Pintxos hopping.", "Hari 3: Kopi & check-out."],
+        itineraryEn: ["Day 1: La Concha check-in.", "Day 2: Pintxos hopping.", "Day 3: Coffee & check-out."]
+      }
+    ];
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function formatHarga(n) { return "Rp " + Math.round(n).toLocaleString("id-ID"); }
+
+    function attachGalleryFallback(imgEl, srcs, label) {
+      if (!imgEl) return;
+      const list = Array.isArray(srcs) ? srcs.filter(Boolean).slice() : [];
+      const placeholder = PLACEHOLDER_IMG(label);
+      const nextSrc = () => list.length ? list.shift() : placeholder;
+      imgEl.onerror = () => {
+        if (list.length) imgEl.src = nextSrc();
+        else { imgEl.onerror = null; imgEl.src = placeholder; }
+      };
+      imgEl.src = nextSrc();
+    }
+
+    function initCulinaryPhotos() {
+      attachGalleryFallback(document.getElementById("cul-tapas"), FOTO_KULINER.tapas, "Tapas");
+      attachGalleryFallback(document.getElementById("cul-paella"), FOTO_KULINER.paella, "Paella");
+      attachGalleryFallback(document.getElementById("cul-churros"), FOTO_KULINER.churros, "Churros");
+    }
+
+    function formatHotelMeta(item, t) {
+      const area = lang === "en" ? item.hotelAreaEn : item.hotelArea;
+      const room = lang === "en" ? item.roomTypeEn : item.roomType;
+      return `
+        <div><strong>${t.hotelLbl}</strong> ${item.hotel}</div>
+        <div class="hotel-sub"><strong>${t.areaLbl}</strong> ${area} · ${room}</div>
+        <div><strong>${t.restoLbl}</strong> ${item.restoran}</div>
+      `;
+    }
+
+    function sinkronBahasaStatis() {
+      const t = I18N[lang];
+      document.documentElement.lang = lang;
+      document.getElementById("lang-toggle").innerText = lang === "id" ? "EN" : "ID";
+      document.getElementById("promo-text").innerText = t.promo;
+      document.getElementById("brand-sub").innerText = t.subtitle;
+      document.getElementById("hero-badge").innerText = t.badge;
+      document.getElementById("hero-title").innerText = t.heroTitle;
+      document.getElementById("hero-desc").innerText = t.heroDesc;
+      document.getElementById("hero-cta").innerText = t.cta;
+      document.getElementById("search-input").placeholder = t.searchPh;
+      document.getElementById("view-toggle-btn").textContent = modeCompact ? t.viewCompact : t.viewFlow;
+      document.getElementById("footer-note").innerText = t.footer;
+      document.getElementById("cart-title").innerText = t.cartTitle;
+      document.getElementById("voucher-input").placeholder = t.voucherPh;
+      document.getElementById("apply-voucher-btn").innerText = t.applyBtn;
+      document.getElementById("lbl-subtotal").innerText = t.subtotal;
+      document.getElementById("lbl-discount").innerText = t.discount;
+      document.getElementById("lbl-total").innerText = t.total;
+      document.getElementById("checkout-btn").innerText = t.checkout;
+
+      const sortSel = document.getElementById("sort-select");
+      sortSel.options[0].text = t.sortDefault;
+      sortSel.options[1].text = t.sortLow;
+      sortSel.options[2].text = t.sortHigh;
+    }
+
+    function gantiBahasa() {
+      lang = lang === "id" ? "en" : "id";
+      sinkronBahasaStatis();
+      renderFilters();
+      renderPaket();
+      updateKeranjang();
+    }
+
+    function salinKode() {
+      if (navigator.clipboard) navigator.clipboard.writeText("VIAESPANA15").catch(() => {});
+      document.getElementById("voucher-input").value = "VIAESPANA15";
+      showToast(I18N[lang].copied);
+    }
+
+    function toggleViewMode() {
+      modeCompact = !modeCompact;
+      document.querySelectorAll(".meta-pills").forEach(el => {
+        el.style.display = modeCompact ? "none" : "";
+      });
+      document.getElementById("view-toggle-btn").textContent = modeCompact ? I18N[lang].viewCompact : I18N[lang].viewFlow;
+    }
+
+    function toggleWish(id, ev) {
+      ev.stopPropagation();
+      const idx = wishlist.indexOf(id);
+      if (idx >= 0) wishlist.splice(idx, 1); else wishlist.push(id);
+      renderPaket();
+    }
+
+    function gantiFoto(id, idx) { aktifFoto[id] = idx; renderPaket(); }
+    function hitungHargaItem(item, stayIdx) { return Math.round(item.hargaDasar * (staycationOpsi[stayIdx]?.mult || 1)); }
+
+    function updateHargaKartu(id) {
+      const item = paket.find(p => p.id === id);
+      const stayIdx = Number(document.getElementById(`stay-${id}`)?.value || 0);
+      const el = document.getElementById(`price-${id}`);
+      if (el && item) el.textContent = formatHarga(hitungHargaItem(item, stayIdx));
+    }
+
+    function labelFilter(d) {
+      if (d === "Semua") return I18N[lang].all;
+      if (d === "Tersimpan") return `${I18N[lang].saved} (${wishlist.length})`;
+      return I18N[lang].filterLabels?.[d] || d;
+    }
+
+    function renderFilters() {
+      const wrap = document.getElementById("dest-filters");
+      wrap.innerHTML = "";
+      destinations.forEach(d => {
+        const btn = document.createElement("button");
+        btn.className = "filter-btn" + (filterDest === d ? " active" : "");
+        btn.innerText = labelFilter(d);
+        btn.onclick = () => { filterDest = d; renderFilters(); renderPaket(); };
+        wrap.appendChild(btn);
+      });
+    }
+
+    function renderPaket() {
+      const t = I18N[lang];
+      const grid = document.getElementById("catalog-list");
+      grid.innerHTML = "";
+      const q = (document.getElementById("search-input").value || "").toLowerCase().trim();
+      const sort = document.getElementById("sort-select").value;
+
+      let list = paket.filter(p => {
+        const matchFilter =
+          filterDest === "Semua" ||
+          (filterDest === "Tersimpan" && wishlist.includes(p.id)) ||
+          p.dest === filterDest ||
+          p.tags.includes(filterDest);
+        const matchQuery = !q || p.dest.toLowerCase().includes(q) || p.nama.toLowerCase().includes(q) || p.hotel.toLowerCase().includes(q) || p.jalurPesawat.toLowerCase().includes(q);
+        return matchFilter && matchQuery;
+      });
+
+      if (sort === "low") list.sort((a, b) => a.hargaDasar - b.hargaDasar);
+      if (sort === "high") list.sort((a, b) => b.hargaDasar - a.hargaDasar);
+
+      list.forEach(item => {
+        const wished = wishlist.includes(item.id);
+        const fotoIdx = aktifFoto[item.id] || 0;
+        const fotoAktif = item.galeri[fotoIdx] || item.galeri[0];
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <div class="photo-frame" onclick="bukaDetail(${item.id})">
+            <span class="promo-chip">${item.badge}</span>
+            <img id="card-img-${item.id}" alt="${item.nama} - ${fotoAktif.label}" />
+          </div>
+          <div class="mini-thumbs">
+            ${item.galeri.map((g, i) => `<button class="thumb-btn ${i === fotoIdx ? "active" : ""}" onclick="gantiFoto(${item.id}, ${i})">${g.label}</button>`).join("")}
+          </div>
+          <div class="card-body">
+            <div class="top-meta">
+              <div class="tag">${labelFilter(item.dest)}</div>
+              <button class="wish-btn ${wished ? "active" : ""}" onclick="toggleWish(${item.id}, event)">${wished ? "♥" : "♡"}</button>
+            </div>
+            <div class="card-title">${item.nama}</div>
+            <div class="card-route">${t.flightLbl} ${item.jalurPesawat}</div>
+            <div class="meta-pills" style="display:${modeCompact ? "none" : ""}">${formatHotelMeta(item, t)}</div>
+            <div class="option-row">
+              <div class="option-field">
+                <label>${t.stayLabel}</label>
+                <select id="stay-${item.id}" onchange="updateHargaKartu(${item.id})">
+                  ${staycationOpsi.map((s, i) => `<option value="${i}">${lang === "en" ? s.enLabel : s.idLabel}</option>`).join("")}
+                </select>
+              </div>
+              <div class="option-field">
+                <label>${t.paxLabel}</label>
+                <select id="pax-${item.id}">
+                  <option value="2 Pax">2 Pax</option>
+                  <option value="1 Pax">1 Pax</option>
+                  <option value="4 Pax">4 Pax</option>
+                </select>
+              </div>
+            </div>
+            <div class="card-price" id="price-${item.id}">${formatHarga(hitungHargaItem(item, 0))}</div>
+            <div class="card-actions">
+              <button class="add-btn" onclick="tambahItem(${item.id})">${t.addPlan}</button>
+              <button class="detail-btn" onclick="bukaDetail(${item.id})">${t.itinerary}</button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+        attachGalleryFallback(document.getElementById(`card-img-${item.id}`), fotoAktif.srcs, `${labelFilter(item.dest)} · ${fotoAktif.label}`);
+      });
+    }
+
+    function bukaDetail(id) {
+      const t = I18N[lang];
+      const item = paket.find(p => p.id === id);
+      if (!item) return;
+      const foto = item.galeri[aktifFoto[id] || 0] || item.galeri[0];
+      const itinList = lang === "en" ? item.itineraryEn : item.itinerary;
+      document.getElementById("detail-title").innerText = item.nama;
+      const img = document.getElementById("detail-img");
+      img.alt = `${item.nama} - ${foto.label}`;
+      attachGalleryFallback(img, foto.srcs, `${labelFilter(item.dest)} · ${foto.label}`);
+      document.getElementById("detail-tag").innerText = `${labelFilter(item.dest)} · ${foto.label}`;
+      document.getElementById("detail-meta").innerHTML = formatHotelMeta(item, t) + `<div><strong>${t.flightLbl}</strong> ${item.jalurPesawat}</div>`;
+      document.getElementById("detail-history").innerHTML = `<strong>${t.historyLbl}</strong> ${lang === "en" ? item.sejarahEn : item.sejarah}`;
+      document.getElementById("detail-itin").innerHTML = itinList.map(x => `<li>${x}</li>`).join("");
+      document.getElementById("detail-add-btn").innerText = t.addPlan;
+      document.getElementById("detail-add-btn").onclick = () => { tambahItem(item.id); tutupDetail(); };
+      document.getElementById("detail-modal").classList.add("show");
+    }
+
+    function tutupDetail() { document.getElementById("detail-modal").classList.remove("show"); }
+
+    function tambahItem(id) {
+      const item = paket.find(p => p.id === id);
+      const stayIdx = Number(document.getElementById(`stay-${id}`)?.value || 0);
+      const stay = staycationOpsi[stayIdx] || staycationOpsi[0];
+      const stayLabel = lang === "en" ? stay.enLabel : stay.idLabel;
+      const pax = document.getElementById(`pax-${id}`)?.value || "2 Pax";
+      const harga = hitungHargaItem(item, stayIdx);
+      const existing = keranjang.find(k => k.id === id && k.stay === stayLabel && k.pax === pax);
+      if (existing) existing.qty += 1;
+      else keranjang.push({ id: item.id, nama: item.nama, dest: item.dest, stay: stayLabel, pax, harga, qty: 1 });
+      updateKeranjang();
+      showToast(I18N[lang].added(labelFilter(item.dest), stayLabel));
+    }
+
+    function ubahQty(idx, delta) {
+      keranjang[idx].qty += delta;
+      if (keranjang[idx].qty <= 0) keranjang.splice(idx, 1);
+      updateKeranjang();
+    }
+
+    function pakaiVoucher() {
+      const kode = (document.getElementById("voucher-input").value || "").trim().toUpperCase();
+      voucherAktif = kode === "VIAESPANA15";
+      showToast(voucherAktif ? I18N[lang].voucherOk : I18N[lang].voucherErr);
+      updateKeranjang();
+    }
+
+    function updateKeranjang() {
+      const t = I18N[lang];
+      const totalQty = keranjang.reduce((s, i) => s + i.qty, 0);
+      document.getElementById("cart-btn").innerHTML = t.cartBtn(totalQty);
+      const list = document.getElementById("cart-items");
+      list.innerHTML = "";
+      if (keranjang.length === 0) {
+        list.innerHTML = `<p class="empty-msg">${t.emptyCart}</p>`;
+        document.getElementById("cart-subtotal").innerText = formatHarga(0);
+        document.getElementById("cart-discount").innerText = "-Rp 0";
+        document.getElementById("cart-total-price").innerText = formatHarga(0);
+        return;
+      }
+      let subtotal = 0;
+      keranjang.forEach((item, idx) => {
+        subtotal += item.harga * item.qty;
+        const row = document.createElement("div");
+        row.className = "cart-item";
+        row.innerHTML = `
+          <div><strong>${item.nama}</strong><br /><small style="color:var(--muted)">${item.stay} · ${item.pax} · ${formatHarga(item.harga)}</small></div>
+          <div class="qty-box">
+            <button class="qty-btn" onclick="ubahQty(${idx}, -1)">-</button>
+            <span>${item.qty}</span>
+            <button class="qty-btn" onclick="ubahQty(${idx}, 1)">+</button>
+          </div>
+        `;
+        list.appendChild(row);
+      });
+      const diskon = voucherAktif ? Math.round(subtotal * 0.15) : 0;
+      document.getElementById("cart-subtotal").innerText = formatHarga(subtotal);
+      document.getElementById("cart-discount").innerText = "-" + formatHarga(diskon);
+      document.getElementById("cart-total-price").innerText = formatHarga(subtotal - diskon);
+    }
+
+    function bukaKeranjang() { document.getElementById("cart-modal").classList.add("show"); }
+    function tutupKeranjang() { document.getElementById("cart-modal").classList.remove("show"); }
+
+    function checkout() {
+      if (keranjang.length === 0) { showToast(I18N[lang].needItem); return; }
+      const nama = (document.getElementById("b-name")?.value || "").trim() || "Tamu";
+      const tgl = document.getElementById("b-date")?.value || "-";
+      const subtotal = keranjang.reduce((s, i) => s + i.harga * i.qty, 0);
+      const diskon = voucherAktif ? Math.round(subtotal * 0.15) : 0;
+      alert(`${I18N[lang].booked(nama, formatHarga(subtotal - diskon))}\nTanggal: ${tgl}`);
+      keranjang = []; voucherAktif = false;
+      document.getElementById("voucher-input").value = "";
+      updateKeranjang(); tutupKeranjang();
+    }
+
+    function kirimPesan(e) {
+      e.preventDefault();
+      const nama = document.getElementById("c-name").value.trim();
+      showToast(`¡Gracias, ${nama}! Pesan konsultasi diterima.`);
+      e.target.reset();
+    }
+
+    sinkronBahasaStatis();
+    initCulinaryPhotos();
+    renderFilters();
+    renderPaket();
+    updateKeranjang();
+  </script>
+</body>
+</html>
