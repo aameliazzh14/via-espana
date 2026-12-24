@@ -17,6 +17,8 @@
       --btn-bg: #e0b463;
       --btn-ink: #0d1f19;
       --line: rgba(224, 180, 99, 0.24);
+      --lh-body: 1.65;
+      --lh-heading: 1.25;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -28,7 +30,10 @@
       color: var(--ink);
       min-height: 100vh;
       padding-bottom: 72px;
+      line-height: var(--lh-body);
     }
+
+    h1, h2, h3 { line-height: var(--lh-heading); }
 
     .promo-bar {
       background: var(--emerald-deep);
@@ -179,6 +184,7 @@
       margin-bottom: 12px;
       border: 1px solid var(--line);
       display: block;
+      background: var(--surface-2);
     }
 
     .market-toolbar {
@@ -396,19 +402,19 @@
       </div>
       <div class="stack-list">
         <div class="info-card">
-          <img id="cul-tapas" class="culinary-photo" alt="Tapas dan Bodega Spanyol" />
+          <img id="cul-tapas" class="culinary-photo" src="tapas.jpg" alt="Tapas dan Bodega Spanyol" />
           <span class="card-kicker">Madrid &amp; Seville</span>
           <h3>Tapas, Jamón Ibérico &amp; Bodega</h3>
           <p>Tortilla española, croquetas, keju manchego, dan irisan jamón untuk teman sore.</p>
         </div>
         <div class="info-card">
-          <img id="cul-paella" class="culinary-photo" alt="Paella Pesisir Spanyol" />
+          <img id="cul-paella" class="culinary-photo" src="paella.jpg" alt="Paella Pesisir Spanyol" />
           <span class="card-kicker">Barcelona &amp; Valencia</span>
           <h3>Paella &amp; Chiringuito Seafood</h3>
           <p>Nasi saffron dengan seafood segar yang paling pas disantap dekat pantai.</p>
         </div>
         <div class="info-card">
-          <img id="cul-churros" class="culinary-photo" alt="Churros con Chocolate" />
+          <img id="cul-churros" class="culinary-photo" src="churros.jpg" alt="Churros con Chocolate" />
           <span class="card-kicker">Morning &amp; Late Night</span>
           <h3>Churros con Chocolate</h3>
           <p>Camilan renyah dengan cokelat kental sebelum atau sesudah jalan kaki.</p>
@@ -546,9 +552,9 @@
     );
 
     const FOTO_KULINER = {
-      tapas: ["img/tapas.jpg"],
-      paella: ["img/paella.jpg"],
-      churros: ["img/churros.jpg"]
+      tapas: ["tapas.jpg"],
+      paella: ["paella.jpg"],
+      churros: ["churros.jpg"]
     };
 
     let lang = "id";
@@ -670,10 +676,10 @@
         sejarahEn: "Santiago Bernabéu tour, Palacio Real, plus tortilla española & churros.",
         hargaDasar: 18500000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel madrid.jpg", "hotel-madrid.jpg", "bernabue.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar madrid.jpg", "kamar-madrid.jpg"] },
-          { label: "Destinasi", srcs: ["bernabue.jpg"] }
-        ],
+          { label: "Foto Hotel", srcs: ["hotel madrid.jpg", "hotel madrid.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar madrid.jpg", "kamar madrid.jpg"] },
+          { label: "Destinasi", srcs: ["bernabue.jpg", "bernabue.jpg"] }
+      ],
         itinerary: ["Hari 1: Tiba di MAD & check-in.", "Hari 2: Bernabéu & Prado.", "Hari 3: Palacio Real & check-out."],
         itineraryEn: ["Day 1: Arrive at MAD & check-in.", "Day 2: Bernabéu & Prado.", "Day 3: Royal Palace & check-out."]
       },
@@ -688,9 +694,9 @@
         sejarahEn: "Camp Nou & Barça Museum, Gaudí architecture, plus seafood paella.",
         hargaDasar: 19200000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel barcelona.jpg", "hotel-barcelona.jpg", "camp nou.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar barcelona.jpg", "kamar-barcelona.jpg"] },
-          { label: "Destinasi", srcs: ["camp nou.jpg"] }
+          { label: "Foto Hotel", srcs: ["hotel barcelona.jpg", "hotel barcelona.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar barcelona.jpg", "kamar barcelona.jpg"] },
+          { label: "Destinasi", srcs: ["camp nou.jpg", "camp nou.jpg"] }
         ],
         itinerary: ["Hari 1: Tiba di BCN & check-in.", "Hari 2: Camp Nou & Sagrada Família.", "Hari 3: Park Güell & check-out."],
         itineraryEn: ["Day 1: Arrive at BCN & check-in.", "Day 2: Camp Nou & Sagrada Família.", "Day 3: Park Güell & check-out."]
@@ -706,9 +712,9 @@
         sejarahEn: "Costa Brava coves, Mallorca beaches, and seaside seafood.",
         hargaDasar: 21400000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel mallorca.jpg", "hotel-mallorca.jpg", "costa brava.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar mallorca.jpg", "kamar-mallorca.jpg"] },
-          { label: "Destinasi", srcs: ["costa brava.jpg"] }
+          { label: "Foto Hotel", srcs: ["hotel mallorca.jpg", "hotel mallorca.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar mallorca.jpg", "kamar mallorca.jpg"] },
+          { label: "Destinasi", srcs: ["costa brava.jpg", "costa brava.jpg"] }
         ],
         itinerary: ["Hari 1: Penerbangan BCN–PMI.", "Hari 2: Boat hop ke cala.", "Hari 3: Sarapan pantai & check-out."],
         itineraryEn: ["Day 1: BCN–PMI flight.", "Day 2: Cove boat hop.", "Day 3: Seaside breakfast & check-out."]
@@ -724,9 +730,9 @@
         sejarahEn: "Jamón ibérico, coastal paella, pintxos, and churros con chocolate.",
         hargaDasar: 20100000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel kuliner.jpg", "hotel-kuliner.jpg", "img/tapas.jpg"] },
+          { label: "Foto Hotel", srcs: ["hotel kuliner.jpg", "hotel kuliner.jpg"] },
           { label: "Kamar & Suite", srcs: ["kamar kuliner.jpg", "kamar kuliner.jpg"] },
-          { label: "Destinasi", srcs: ["tapas.jpg"] }
+          { label: "Destinasi", srcs: ["tapas.jpg", "tapas.jpg"] }
         ],
         itinerary: ["Hari 1: Tapas walk Madrid.", "Hari 2: AVE ke Barcelona.", "Hari 3: Churros & check-out."],
         itineraryEn: ["Day 1: Madrid tapas walk.", "Day 2: AVE to Barcelona.", "Day 3: Churros & check-out."]
@@ -742,10 +748,10 @@
         sejarahEn: "Real Alcázar, flamenco, and tapas at Seville's oldest bodegas.",
         hargaDasar: 17200000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel seville.jpg", "hotel-seville.jpg", "alcazar.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar seville.jpg", "kamar-seville.jpg"] },
-          { label: "Destinasi", srcs: ["alcazar.jpg"] }
-        ],
+          { label: "Foto Hotel", srcs: ["hotel seville.jpg", "hotel seville.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar seville.jpg", "kamar seville.jpg"] },
+          { label: "Destinasi", srcs: ["alcazar.jpg", "alcazar.jpg"] }
+      ],
         itinerary: ["Hari 1: AVE ke Seville.", "Hari 2: Alcázar & flamenco.", "Hari 3: Tapas Triana & check-out."],
         itineraryEn: ["Day 1: AVE to Seville.", "Day 2: Alcázar & flamenco.", "Day 3: Triana tapas & check-out."]
       },
@@ -760,9 +766,9 @@
         sejarahEn: "Nasrid Alhambra, Albaicín, and evening tapas.",
         hargaDasar: 16800000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel granada.jpg", "hotel-granada.jpg", "generalife granada.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar granada.jpg", "kamar-granada.jpg"] },
-          { label: "Destinasi", srcs: ["generalife granada.jpg"] }
+          { label: "Foto Hotel", srcs: ["hotel granada.jpg", "hotel granada.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar granada.jpg", "kamar granada.jpg"] },
+          { label: "Destinasi", srcs: ["generalife granada.jpg", "generalife granada.jpg"] }
         ],
         itinerary: ["Hari 1: Check-in Granada.", "Hari 2: Alhambra & Generalife.", "Hari 3: Albaicín & check-out."],
         itineraryEn: ["Day 1: Granada check-in.", "Day 2: Alhambra & Generalife.", "Day 3: Albaicín & check-out."]
@@ -778,9 +784,9 @@
         sejarahEn: "Mezquita-Catedral, Roman Bridge, and flower patios.",
         hargaDasar: 17500000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel cordoba.jpg", "hotel-cordoba.jpg", "masjid cordoba.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar cordoba.jpg", "kamar-cordoba.jpg"] },
-          { label: "Destinasi", srcs: ["masjid cordoba.jpg"] }
+          { label: "Foto Hotel", srcs: ["hotel cordoba.jpg", "hotel cordoba.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar cordoba.jpg", "kamar cordoba.jpg"] },
+          { label: "Destinasi", srcs: ["masjid cordoba.jpg", "masjid cordoba.jpg"] }
         ],
         itinerary: ["Hari 1: Check-in & Jembatan Romawi.", "Hari 2: Mezquita & Judería.", "Hari 3: Patio breakfast & lanjut."],
         itineraryEn: ["Day 1: Check-in & Roman Bridge.", "Day 2: Mezquita & Judería.", "Day 3: Patio breakfast & continue."]
@@ -796,9 +802,9 @@
         sejarahEn: "Birthplace of paella, Turia gardens, and Valencia coast.",
         hargaDasar: 17900000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel valencia.jpg", "hotel-valencia.jpg", "valencia-arts.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar valencia.jpg", "kamar-valencia.jpg"] },
-          { label: "Destinasi", srcs: ["valencia-arts.jpg"] }
+          { label: "Foto Hotel", srcs: ["hotel valencia.jpg", "hotel valencia.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar valencia.jpg", "kamar valencia.jpg"] },
+          { label: "Destinasi", srcs: ["valencia art.jpg", "valencia art.jpg"] }
         ],
         itinerary: ["Hari 1: Check-in & paella.", "Hari 2: Turia & pantai.", "Hari 3: Kopi & check-out."],
         itineraryEn: ["Day 1: Check-in & paella.", "Day 2: Turia & coast.", "Day 3: Coffee & check-out."]
@@ -814,15 +820,15 @@
         sejarahEn: "Hilltop city with Cristo de la Luz and Gothic landmarks.",
         hargaDasar: 16400000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel toledo.jpg", "hotel-toledo.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar toledo.jpg", "kamar-toledo.jpg"] },
+          { label: "Foto Hotel", srcs: ["hotel toledo.jpg", "hotel toledo.jpg"] },
+          { label: "Kamar & Suite", srcs: ["kamar toledo.jpg", "kamar toledo.jpg"] },
           { label: "Destinasi", srcs: ["masjid toledo.jpg", "masjid toledo.jpg"] }
         ],
         itinerary: ["Hari 1: Check-in Toledo.", "Hari 2: Cristo de la Luz & kota tua.", "Hari 3: Sarapan & kembali."],
         itineraryEn: ["Day 1: Toledo check-in.", "Day 2: Cristo de la Luz & old town.", "Day 3: Breakfast & return."]
       },
       {
-        id: 13, dest: "San Sebastián", tags: ["San Sebastián", "Pantai", "Kuliner"], badge: "EAS / BIO",
+        id: 13, dest: "Sensabastián", tags: ["Sensabastián", "Pantai", "Kuliner"], badge: "EAS / BIO",
         nama: "San Sebastián La Concha & Pintxos",
         hotel: "Hotel Maria Cristina", hotelArea: "La Concha", hotelAreaEn: "La Concha",
         roomType: "Junior Suite", roomTypeEn: "Junior Suite",
@@ -832,9 +838,9 @@
         sejarahEn: "La Concha bay and pintxos in Parte Vieja.",
         hargaDasar: 20800000,
         galeri: [
-          { label: "Foto Hotel", srcs: ["hotel sensabastian.jpg", "hotel sensabastian.jpg", "hotel sensabastian.jpg", "la-concha.jpg"] },
-          { label: "Kamar & Suite", srcs: ["kamar sensabastian.jpg", "kamar sensabastian.jpg", "kamar sensabastian.jpg"] },
-          { label: "Destinasi", srcs: ["la-concha.jpg", "la concha.jpg"] }
+          { label: "Foto Hotel", srcs: ["hotel sensabastian.jpg", "hotel sensabastian.jpg"] },
+          { label: "Kamar & Suite", srcs: ["hotel sensabastian.jpg", "hotel sensabastian.jpg"] },
+          { label: "Destinasi", srcs: ["la concha.jpg", "la concha.jpg"] }
         ],
         itinerary: ["Hari 1: Check-in La Concha.", "Hari 2: Pintxos hopping.", "Hari 3: Kopi & check-out."],
         itineraryEn: ["Day 1: La Concha check-in.", "Day 2: Pintxos hopping.", "Day 3: Coffee & check-out."]
