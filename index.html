@@ -9,16 +9,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #efe6d8;
+      --bg: #f4eee4;
       --surface: #ffffff;
-      --surface-2: #f7f2ea;
-      --ink: #16263b;
-      --muted: #526275;
-      --accent: #c45d3b;
-      --terracotta: #c45d3b;
-      --navy: #16263b;
+      --surface-2: #f8f4ed;
+      --ink: #2f4538;
+      --muted: #5b675f;
+      --accent: #b84a27;
+      --terracotta: #b84a27;
+      --navy: #2f4538;
       --gold: #c69c4d;
-      --line: rgba(22, 38, 59, 0.16);
+      --line: rgba(47, 69, 56, 0.15);
       --header-h: 68px;
     }
 
@@ -28,9 +28,10 @@
     body {
       font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
       background:
-        radial-gradient(circle at 12% 8%, rgba(198, 156, 77, 0.2), transparent 38%),
-        radial-gradient(circle at 88% 24%, rgba(196, 93, 59, 0.12), transparent 42%),
-        linear-gradient(180deg, #f5efe4 0%, #ebe0ce 55%, #f3ece1 100%);
+        radial-gradient(circle at 10% 6%, rgba(198, 156, 77, 0.22), transparent 36%),
+        radial-gradient(circle at 90% 22%, rgba(184, 74, 39, 0.12), transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(47, 69, 56, 0.06), transparent 48%),
+        linear-gradient(180deg, #f7f2ea 0%, #ede3d3 52%, #f4eee4 100%);
       color: var(--ink);
       min-height: 100vh;
       padding-bottom: 72px;
@@ -84,10 +85,10 @@
     }
 
     .brand { flex-shrink: 0; }
-    .brand h1 { font-size: 1.22rem; letter-spacing: 3.5px; color: var(--navy); }
+    .brand h1 { font-size: 1.2rem; letter-spacing: 3.5px; color: var(--navy); }
     .brand span {
       display: block;
-      font-size: 0.65rem;
+      font-size: 0.64rem;
       color: var(--accent);
       letter-spacing: 1.5px;
       text-transform: uppercase;
@@ -105,7 +106,7 @@
     .nav-links a {
       color: var(--ink);
       text-decoration: none;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       padding: 6px 9px;
       border-radius: 999px;
@@ -122,7 +123,7 @@
       border: 1px solid var(--line);
       padding: 7px 12px;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
@@ -135,7 +136,7 @@
       padding: 8px 14px;
       border-radius: 999px;
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       cursor: pointer;
       white-space: nowrap;
     }
@@ -148,7 +149,7 @@
     }
     .section-head { margin-bottom: 16px; }
     .section-eyebrow {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
@@ -156,19 +157,19 @@
       margin-bottom: 5px;
       display: block;
     }
-    .section-head h2 { font-size: 1.65rem; font-weight: 600; color: var(--navy); margin-bottom: 5px; }
-    .section-head p { font-size: 0.9rem; color: var(--muted); }
+    .section-head h2 { font-size: 1.55rem; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
+    .section-head p { font-size: 0.88rem; color: var(--muted); }
 
     .hero {
       background:
-        radial-gradient(circle at top right, rgba(198, 156, 77, 0.24), transparent 46%),
+        radial-gradient(circle at top right, rgba(198, 156, 77, 0.22), transparent 46%),
         var(--surface);
       border: 1px solid var(--line);
       border-top: 4px solid var(--gold);
       border-radius: 24px;
-      padding: 40px 26px;
+      padding: 38px 26px;
       text-align: center;
-      box-shadow: 0 14px 36px rgba(22, 38, 59, 0.08);
+      box-shadow: 0 14px 36px rgba(47, 69, 56, 0.08);
     }
 
     .hero-badge {
@@ -176,7 +177,7 @@
       border: 1px solid var(--gold);
       color: var(--navy);
       background: var(--surface-2);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 1.8px;
       text-transform: uppercase;
@@ -185,8 +186,8 @@
       margin-bottom: 12px;
     }
 
-    .hero h2 { font-size: clamp(1.9rem, 4.2vw, 2.75rem); font-weight: 600; margin-bottom: 10px; color: var(--navy); }
-    .hero p { max-width: 680px; margin: 0 auto 20px; color: var(--muted); font-size: 0.95rem; }
+    .hero h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 600; margin-bottom: 10px; color: var(--navy); }
+    .hero p { max-width: 680px; margin: 0 auto 20px; color: var(--muted); font-size: 0.92rem; }
 
     .route-strip {
       display: flex;
@@ -194,7 +195,7 @@
       gap: 8px;
       flex-wrap: wrap;
       margin-bottom: 22px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--navy);
       font-weight: 600;
     }
@@ -210,9 +211,9 @@
       background: var(--terracotta);
       color: #fff;
       text-decoration: none;
-      padding: 11px 24px;
+      padding: 10px 22px;
       border-radius: 999px;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       font-weight: 700;
     }
     .hero-cta.secondary {
@@ -225,23 +226,23 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 16px;
-      padding: 14px;
+      padding: 13px;
       margin-bottom: 12px;
       display: grid;
       grid-template-columns: 2fr 1fr auto;
       gap: 10px;
       align-items: center;
-      box-shadow: 0 6px 18px rgba(22, 38, 59, 0.04);
+      box-shadow: 0 6px 18px rgba(47, 69, 56, 0.04);
     }
 
     .search-input, .sort-select, .form-input, .form-textarea {
       width: 100%;
-      padding: 10px 12px;
+      padding: 9px 12px;
       border-radius: 10px;
       border: 1px solid var(--line);
       background: var(--surface-2);
       color: var(--ink);
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       font-family: inherit;
     }
 
@@ -262,7 +263,7 @@
     }
     .filter-row::-webkit-scrollbar { display: none; }
     .filter-group-label {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1.2px;
@@ -278,7 +279,7 @@
       padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       white-space: nowrap;
     }
@@ -288,7 +289,7 @@
       border-color: var(--terracotta);
     }
 
-    .product-grid { display: flex; flex-direction: column; gap: 20px; }
+    .product-grid { display: flex; flex-direction: column; gap: 18px; }
 
     .card {
       background: var(--surface);
@@ -297,10 +298,10 @@
       border: 1px solid var(--line);
       display: grid;
       grid-template-columns: 1fr;
-      box-shadow: 0 10px 26px rgba(22, 38, 59, 0.06);
+      box-shadow: 0 10px 26px rgba(47, 69, 56, 0.06);
     }
     @media (min-width: 740px) {
-      .card { grid-template-columns: 380px 1fr; align-items: stretch; }
+      .card { grid-template-columns: 370px 1fr; align-items: stretch; }
     }
 
     .card-media {
@@ -330,7 +331,7 @@
       background: #e3d8c6;
     }
     @media (min-width: 740px) {
-      .photo-frame { flex: 1; min-height: 270px; aspect-ratio: auto; }
+      .photo-frame { flex: 1; min-height: 255px; aspect-ratio: auto; }
     }
     .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
@@ -338,7 +339,7 @@
       position: absolute; top: 10px; left: 10px;
       background: var(--navy); color: #f6f2e9;
       border: 1px solid var(--gold);
-      font-size: 0.7rem; padding: 4px 10px; border-radius: 999px; font-weight: 700;
+      font-size: 0.68rem; padding: 4px 10px; border-radius: 999px; font-weight: 700;
     }
 
     .slide-nav-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
@@ -347,8 +348,8 @@
       border: 1px solid var(--line);
       color: var(--navy);
       border-radius: 8px;
-      padding: 5px 9px;
-      font-size: 0.75rem;
+      padding: 4px 9px;
+      font-size: 0.74rem;
       font-weight: 700;
       cursor: pointer;
     }
@@ -356,36 +357,56 @@
     .mini-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
     .thumb-btn {
       border: 1px solid var(--line); background: var(--surface); border-radius: 9px;
-      padding: 7px 6px; font-size: 0.72rem; color: var(--muted); cursor: pointer;
+      padding: 6px 6px; font-size: 0.7rem; color: var(--muted); cursor: pointer;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
     .thumb-btn.active { border-color: var(--terracotta); color: var(--navy); font-weight: 700; background: #fff5f1; }
 
-    .card-body { padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; }
-    .top-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-    .tag { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--accent); font-weight: 700; }
-    .wish-btn { background: none; border: none; font-size: 1.15rem; cursor: pointer; color: var(--muted); }
+    .card-body {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .top-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; }
+    .tag { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--accent); font-weight: 700; }
+    .wish-btn { background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--muted); }
     .wish-btn.active { color: var(--terracotta); }
 
-    .card-title { font-size: 1.24rem; font-weight: 700; margin-bottom: 4px; color: var(--navy); }
-    .card-route { font-size: 0.82rem; color: var(--accent); font-weight: 600; margin-bottom: 8px; }
-    .card-summary { font-size: 0.84rem; color: var(--navy); background: var(--surface-2); border-radius: 10px; padding: 8px 10px; margin-bottom: 10px; }
+    .card-title { font-size: 1.06rem; font-weight: 700; margin-bottom: 3px; color: var(--navy); }
+    .card-route { font-size: 0.78rem; color: var(--accent); font-weight: 600; margin-bottom: 5px; }
+    .card-summary {
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--line);
+      margin-bottom: 8px;
+    }
 
-    .meta-pills { display: flex; flex-direction: column; gap: 4px; font-size: 0.84rem; color: var(--muted); margin-bottom: 12px; }
-    .meta-pills strong { color: var(--ink); }
-    .hotel-sub { font-size: 0.8rem; padding-left: 8px; border-left: 2px solid var(--gold); }
+    .meta-pills { display: flex; flex-direction: column; gap: 3px; font-size: 0.8rem; color: var(--muted); line-height: 1.45; }
+    .meta-pills strong { color: var(--ink); font-weight: 600; }
+    .hotel-sub { font-size: 0.78rem; padding-left: 8px; border-left: 2px solid var(--gold); }
 
-    .option-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; font-size: 0.82rem; color: var(--muted); }
-    .option-field { display: flex; flex-direction: column; gap: 4px; }
-    .option-field select { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--ink); background: var(--surface-2); font-size: 0.84rem; }
+    .card-footer-stack {
+      padding-top: 10px;
+      border-top: 1px dashed var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
 
-    .card-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-    .card-price { font-size: 1.14rem; font-weight: 700; color: var(--navy); }
-    .price-note { font-size: 0.76rem; color: var(--muted); }
+    .option-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 0.78rem; color: var(--muted); }
+    .option-field { display: flex; flex-direction: column; gap: 3px; }
+    .option-field select { padding: 7px 9px; border-radius: 8px; border: 1px solid var(--line); color: var(--ink); background: var(--surface-2); font-size: 0.8rem; }
+
+    .card-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .card-price { font-size: 1.02rem; font-weight: 700; color: var(--navy); }
+    .price-note { font-size: 0.73rem; color: var(--muted); }
 
     .card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .add-btn { background: var(--terracotta); color: #fff; border: none; padding: 11px 14px; border-radius: 10px; font-weight: 700; cursor: pointer; }
-    .detail-btn { background: var(--surface-2); color: var(--navy); border: 1px solid var(--line); padding: 11px 14px; border-radius: 10px; font-weight: 600; cursor: pointer; }
+    .add-btn { background: var(--terracotta); color: #fff; border: none; padding: 9px 12px; border-radius: 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; }
+    .detail-btn { background: var(--surface-2); color: var(--navy); border: 1px solid var(--line); padding: 9px 12px; border-radius: 10px; font-weight: 600; font-size: 0.82rem; cursor: pointer; }
 
     .grid-2-extra { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .extra-tile {
@@ -395,14 +416,14 @@
     .extra-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .extra-tag {
       position: absolute; top: 10px; left: 10px;
-      background: rgba(22, 38, 59, 0.86); color: #f6f2e9; border: 1px solid var(--gold);
+      background: rgba(47, 69, 56, 0.88); color: #f6f2e9; border: 1px solid var(--gold);
       font-size: 0.66rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
       padding: 3px 9px; border-radius: 999px;
     }
     .extra-caption {
       position: absolute; inset: auto 0 0 0; padding: 20px 12px 9px;
-      background: linear-gradient(transparent, rgba(22, 38, 59, 0.86));
-      color: #fff; font-size: 0.84rem; font-weight: 600;
+      background: linear-gradient(transparent, rgba(47, 69, 56, 0.86));
+      color: #fff; font-size: 0.82rem; font-weight: 600;
     }
 
     .flight-banner {
@@ -412,8 +433,8 @@
     .flight-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .flight-banner-caption {
       position: absolute; inset: auto 0 0 0; padding: 24px 16px 12px;
-      background: linear-gradient(transparent, rgba(22, 38, 59, 0.84));
-      color: #fff; font-size: 0.86rem; font-weight: 600;
+      background: linear-gradient(transparent, rgba(47, 69, 56, 0.84));
+      color: #fff; font-size: 0.84rem; font-weight: 600;
     }
 
     .stack-list { display: grid; grid-template-columns: 1fr; gap: 12px; }
@@ -427,59 +448,67 @@
     .info-card {
       background: var(--surface); border: 1px solid var(--line);
       border-radius: 18px; padding: 16px 18px;
-      box-shadow: 0 6px 18px rgba(22, 38, 59, 0.04);
+      box-shadow: 0 6px 18px rgba(47, 69, 56, 0.04);
     }
     .info-photo {
       width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
       border-radius: 12px; margin-bottom: 12px; border: 1px solid var(--line); display: block;
     }
-    .info-card .card-kicker { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); font-weight: 700; margin-bottom: 4px; display: block; }
-    .info-card h3 { font-size: 1.08rem; margin-bottom: 6px; color: var(--accent); }
-    .info-card p { font-size: 0.88rem; color: var(--muted); }
+
+    #kuliner .info-card { padding: 12px 14px; }
+    #kuliner .info-photo {
+      aspect-ratio: 4 / 3;
+      height: 215px;
+      border-radius: 14px;
+    }
+
+    .info-card .card-kicker { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); font-weight: 700; margin-bottom: 4px; display: block; }
+    .info-card h3 { font-size: 1.02rem; margin-bottom: 5px; color: var(--accent); }
+    .info-card p { font-size: 0.84rem; color: var(--muted); }
 
     .history-box {
       background: var(--surface-2); border-left: 3px solid var(--gold);
-      padding: 10px 12px; border-radius: 8px; font-size: 0.84rem; color: var(--muted); margin-bottom: 12px;
+      padding: 10px 12px; border-radius: 8px; font-size: 0.82rem; color: var(--muted); margin-bottom: 12px;
     }
 
     .contact-form { display: flex; flex-direction: column; gap: 10px; }
-    .contact-form label, .booking-form label { font-size: 0.8rem; font-weight: 600; color: var(--ink); display: block; margin-bottom: 4px; }
-    .contact-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.9rem; color: var(--muted); }
+    .contact-form label, .booking-form label { font-size: 0.78rem; font-weight: 600; color: var(--ink); display: block; margin-bottom: 4px; }
+    .contact-list { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 0.86rem; color: var(--muted); }
     .contact-list strong { color: var(--ink); }
-    .status-note { font-size: 0.85rem; color: var(--navy); background: var(--surface-2); border: 1px solid var(--line); padding: 10px 12px; border-radius: 10px; display: none; }
+    .status-note { font-size: 0.82rem; color: var(--navy); background: var(--surface-2); border: 1px solid var(--line); padding: 10px 12px; border-radius: 10px; display: none; }
     .status-note.show { display: block; }
 
     footer {
       max-width: 980px; margin: 44px auto 0; padding: 20px 16px;
       border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px;
-      font-size: 0.84rem; color: var(--muted);
+      font-size: 0.82rem; color: var(--muted);
     }
 
-    .modal-overlay { position: fixed; inset: 0; background: rgba(22, 38, 59, 0.58); display: none; justify-content: center; align-items: center; z-index: 50; padding: 16px; }
+    .modal-overlay { position: fixed; inset: 0; background: rgba(47, 69, 56, 0.56); display: none; justify-content: center; align-items: center; z-index: 50; padding: 16px; }
     .modal-overlay.show { display: flex; }
     .modal { background: var(--surface); width: 100%; max-width: 560px; border-radius: 18px; padding: 22px; max-height: 90vh; display: flex; flex-direction: column; border: 1px solid var(--line); }
     .modal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 12px; }
     .close-btn { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--muted); }
     .modal-body-scroll { overflow-y: auto; padding-right: 4px; }
-    .itin-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; font-size: 0.86rem; color: var(--muted); }
+    .itin-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin: 10px 0 14px; font-size: 0.84rem; color: var(--muted); }
     .itin-list li { background: var(--surface-2); padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line); }
     .cart-items { overflow-y: auto; max-height: 220px; margin-bottom: 12px; }
     .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px dashed var(--line); gap: 8px; }
     .qty-box { display: flex; align-items: center; gap: 6px; }
     .qty-btn { width: 24px; height: 24px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font-weight: 700; cursor: pointer; }
     .voucher-row { display: flex; gap: 8px; margin-bottom: 12px; }
-    .voucher-row input { flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font-size: 0.84rem; }
+    .voucher-row input { flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); font-size: 0.82rem; }
     .booking-form { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; padding-top: 8px; border-top: 1px dashed var(--line); }
-    .cart-summary { font-size: 0.88rem; color: var(--muted); margin-bottom: 12px; display: flex; flex-direction: column; gap: 4px; }
-    .cart-total { display: flex; justify-content: space-between; font-size: 1.05rem; font-weight: 700; color: var(--ink); padding-top: 6px; border-top: 1px solid var(--line); }
-    .checkout-btn { width: 100%; background: var(--terracotta); color: #fff; border: none; padding: 12px; border-radius: 10px; font-weight: 700; cursor: pointer; }
+    .cart-summary { font-size: 0.86rem; color: var(--muted); margin-bottom: 12px; display: flex; flex-direction: column; gap: 4px; }
+    .cart-total { display: flex; justify-content: space-between; font-size: 1rem; font-weight: 700; color: var(--ink); padding-top: 6px; border-top: 1px solid var(--line); }
+    .checkout-btn { width: 100%; background: var(--terracotta); color: #fff; border: none; padding: 11px; border-radius: 10px; font-weight: 700; cursor: pointer; }
     .empty-msg { text-align: center; color: var(--muted); padding: 20px 0; }
     .quick-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; margin-bottom: 10px; border: 1px solid var(--line); display: block; }
 
     .toast {
       position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(20px);
       background: var(--navy); color: #f6f2e9; border: 1px solid var(--gold);
-      padding: 10px 18px; border-radius: 999px; font-size: 0.85rem; font-weight: 700;
+      padding: 10px 18px; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
       opacity: 0; pointer-events: none; transition: all 0.25s ease; z-index: 80;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
@@ -800,9 +829,9 @@
     const WISHLIST_KEY = "via_espana_wishlist_v1";
     const PLACEHOLDER_IMG = (label) => "data:image/svg+xml;utf8," + encodeURIComponent(
       `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
-        <rect width="800" height="500" fill="#f7f2ea"/>
-        <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#16263b" font-family="Georgia,serif" font-size="34">VIA ESPAÑA</text>
-        <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#c45d3b" font-family="Segoe UI,sans-serif" font-size="22">${label}</text>
+        <rect width="800" height="500" fill="#f8f4ed"/>
+        <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#2f4538" font-family="Georgia,serif" font-size="34">VIA ESPAÑA</text>
+        <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#b84a27" font-family="Segoe UI,sans-serif" font-size="22">${label}</text>
       </svg>`
     );
 
@@ -874,7 +903,7 @@
         hotelLbl: "Hotel:",
         areaLbl: "Area & Kamar:",
         restoLbl: "Kuliner:",
-        flightLbl: "Jalur Udara:",
+        flightLbl: "Rute:",
         arrivalLbl: "Kedatangan:",
         historyLbl: "Warisan:",
         priceNote: "Estimasi darat & hotel",
@@ -924,7 +953,7 @@
         hotelLbl: "Hotel:",
         areaLbl: "Area & Room:",
         restoLbl: "Dining:",
-        flightLbl: "Flight Route:",
+        flightLbl: "Route:",
         arrivalLbl: "Arrival:",
         historyLbl: "Heritage:",
         priceNote: "Land & hotel estimate",
@@ -1402,7 +1431,7 @@
               <div class="card-summary">${summaryText}</div>
               <div class="meta-pills" style="display:${modeCompact ? "none" : ""}">${formatHotelMeta(item, t)}</div>
             </div>
-            <div>
+            <div class="card-footer-stack">
               <div class="option-row">
                 <div class="option-field">
                   <label>${t.stayLabel}</label>
