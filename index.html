@@ -9,16 +9,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #faf7f2;
+      --bg: #efe6d8;
       --surface: #ffffff;
-      --surface-2: #f1eae0;
+      --surface-2: #f7f2ea;
       --ink: #16263b;
       --muted: #526275;
       --accent: #c45d3b;
       --terracotta: #c45d3b;
       --navy: #16263b;
       --gold: #c69c4d;
-      --line: rgba(22, 38, 59, 0.14);
+      --line: rgba(22, 38, 59, 0.16);
       --header-h: 68px;
     }
 
@@ -28,9 +28,9 @@
     body {
       font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
       background:
-        radial-gradient(circle at 12% 8%, rgba(198, 156, 77, 0.14), transparent 36%),
-        radial-gradient(circle at 88% 24%, rgba(196, 93, 59, 0.09), transparent 40%),
-        linear-gradient(180deg, #faf7f2 0%, #f3ece1 55%, #faf7f2 100%);
+        radial-gradient(circle at 12% 8%, rgba(198, 156, 77, 0.2), transparent 38%),
+        radial-gradient(circle at 88% 24%, rgba(196, 93, 59, 0.12), transparent 42%),
+        linear-gradient(180deg, #f5efe4 0%, #ebe0ce 55%, #f3ece1 100%);
       color: var(--ink);
       min-height: 100vh;
       padding-bottom: 72px;
@@ -70,7 +70,7 @@
     }
 
     header {
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
       padding: 12px 20px;
       position: sticky;
@@ -144,7 +144,7 @@
     .section-block {
       margin-top: 48px;
       padding-top: 28px;
-      border-top: 1px solid rgba(198, 156, 77, 0.28);
+      border-top: 1px solid rgba(198, 156, 77, 0.36);
     }
     .section-head { margin-bottom: 16px; }
     .section-eyebrow {
@@ -161,14 +161,14 @@
 
     .hero {
       background:
-        radial-gradient(circle at top right, rgba(198, 156, 77, 0.2), transparent 46%),
+        radial-gradient(circle at top right, rgba(198, 156, 77, 0.24), transparent 46%),
         var(--surface);
       border: 1px solid var(--line);
       border-top: 4px solid var(--gold);
       border-radius: 24px;
       padding: 40px 26px;
       text-align: center;
-      box-shadow: 0 14px 36px rgba(22, 38, 59, 0.06);
+      box-shadow: 0 14px 36px rgba(22, 38, 59, 0.08);
     }
 
     .hero-badge {
@@ -231,6 +231,7 @@
       grid-template-columns: 2fr 1fr auto;
       gap: 10px;
       align-items: center;
+      box-shadow: 0 6px 18px rgba(22, 38, 59, 0.04);
     }
 
     .search-input, .sort-select, .form-input, .form-textarea {
@@ -253,12 +254,13 @@
     .filter-row {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       overflow-x: auto;
       flex-wrap: nowrap;
-      padding-bottom: 4px;
-      scrollbar-width: thin;
+      padding-bottom: 2px;
+      scrollbar-width: none;
     }
+    .filter-row::-webkit-scrollbar { display: none; }
     .filter-group-label {
       font-size: 0.72rem;
       font-weight: 700;
@@ -266,17 +268,17 @@
       letter-spacing: 1.2px;
       color: var(--muted);
       flex-shrink: 0;
-      min-width: 56px;
+      min-width: 52px;
     }
     .filter-btn {
       flex: 0 0 auto;
       background: var(--surface);
       color: var(--ink);
       border: 1px solid var(--line);
-      padding: 6px 13px;
+      padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
-      font-size: 0.81rem;
+      font-size: 0.8rem;
       font-weight: 600;
       white-space: nowrap;
     }
@@ -295,22 +297,27 @@
       border: 1px solid var(--line);
       display: grid;
       grid-template-columns: 1fr;
-      box-shadow: 0 8px 24px rgba(22, 38, 59, 0.04);
+      box-shadow: 0 10px 26px rgba(22, 38, 59, 0.06);
     }
     @media (min-width: 740px) {
-      .card { grid-template-columns: 320px 1fr; }
+      .card { grid-template-columns: 380px 1fr; align-items: stretch; }
     }
 
     .card-media {
       background: var(--surface-2);
-      padding: 12px;
+      padding: 10px;
       display: flex;
       flex-direction: column;
       gap: 8px;
       border-bottom: 1px solid var(--line);
     }
     @media (min-width: 740px) {
-      .card-media { border-bottom: none; border-right: 1px solid var(--line); }
+      .card-media {
+        height: 100%;
+        justify-content: space-between;
+        border-bottom: none;
+        border-right: 1px solid var(--line);
+      }
     }
 
     .photo-frame {
@@ -320,7 +327,10 @@
       border-radius: 14px;
       overflow: hidden;
       cursor: pointer;
-      background: #e7dfd3;
+      background: #e3d8c6;
+    }
+    @media (min-width: 740px) {
+      .photo-frame { flex: 1; min-height: 270px; aspect-ratio: auto; }
     }
     .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
@@ -377,62 +387,33 @@
     .add-btn { background: var(--terracotta); color: #fff; border: none; padding: 11px 14px; border-radius: 10px; font-weight: 700; cursor: pointer; }
     .detail-btn { background: var(--surface-2); color: var(--navy); border: 1px solid var(--line); padding: 11px 14px; border-radius: 10px; font-weight: 600; cursor: pointer; }
 
-    .grid-2-extra {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
+    .grid-2-extra { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .extra-tile {
-      position: relative;
-      border-radius: 16px;
-      overflow: hidden;
-      aspect-ratio: 4 / 3;
-      border: 1px solid var(--line);
-      background: var(--surface-2);
+      position: relative; border-radius: 16px; overflow: hidden;
+      aspect-ratio: 4 / 3; border: 1px solid var(--line); background: var(--surface-2);
     }
     .extra-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .extra-tag {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(22, 38, 59, 0.86);
-      color: #f6f2e9;
-      border: 1px solid var(--gold);
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      padding: 3px 9px;
-      border-radius: 999px;
+      position: absolute; top: 10px; left: 10px;
+      background: rgba(22, 38, 59, 0.86); color: #f6f2e9; border: 1px solid var(--gold);
+      font-size: 0.66rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+      padding: 3px 9px; border-radius: 999px;
     }
     .extra-caption {
-      position: absolute;
-      inset: auto 0 0 0;
-      padding: 20px 12px 9px;
+      position: absolute; inset: auto 0 0 0; padding: 20px 12px 9px;
       background: linear-gradient(transparent, rgba(22, 38, 59, 0.86));
-      color: #fff;
-      font-size: 0.84rem;
-      font-weight: 600;
+      color: #fff; font-size: 0.84rem; font-weight: 600;
     }
 
     .flight-banner {
-      position: relative;
-      border-radius: 18px;
-      overflow: hidden;
-      aspect-ratio: 21 / 9;
-      border: 1px solid var(--line);
-      margin-bottom: 14px;
-      background: var(--surface-2);
+      position: relative; border-radius: 18px; overflow: hidden;
+      aspect-ratio: 21 / 9; border: 1px solid var(--line); margin-bottom: 14px; background: var(--surface-2);
     }
     .flight-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .flight-banner-caption {
-      position: absolute;
-      inset: auto 0 0 0;
-      padding: 24px 16px 12px;
+      position: absolute; inset: auto 0 0 0; padding: 24px 16px 12px;
       background: linear-gradient(transparent, rgba(22, 38, 59, 0.84));
-      color: #fff;
-      font-size: 0.86rem;
-      font-weight: 600;
+      color: #fff; font-size: 0.86rem; font-weight: 600;
     }
 
     .stack-list { display: grid; grid-template-columns: 1fr; gap: 12px; }
@@ -444,20 +425,13 @@
     }
 
     .info-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 16px 18px;
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: 18px; padding: 16px 18px;
+      box-shadow: 0 6px 18px rgba(22, 38, 59, 0.04);
     }
     .info-photo {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-      border-radius: 12px;
-      margin-bottom: 12px;
-      border: 1px solid var(--line);
-      display: block;
-      background: var(--surface-2);
+      width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+      border-radius: 12px; margin-bottom: 12px; border: 1px solid var(--line); display: block;
     }
     .info-card .card-kicker { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); font-weight: 700; margin-bottom: 4px; display: block; }
     .info-card h3 { font-size: 1.08rem; margin-bottom: 6px; color: var(--accent); }
@@ -465,8 +439,7 @@
 
     .history-box {
       background: var(--surface-2); border-left: 3px solid var(--gold);
-      padding: 10px 12px; border-radius: 8px; font-size: 0.84rem; color: var(--muted);
-      margin-bottom: 12px;
+      padding: 10px 12px; border-radius: 8px; font-size: 0.84rem; color: var(--muted); margin-bottom: 12px;
     }
 
     .contact-form { display: flex; flex-direction: column; gap: 10px; }
@@ -478,8 +451,7 @@
 
     footer {
       max-width: 980px; margin: 44px auto 0; padding: 20px 16px;
-      border-top: 1px solid var(--line);
-      display: flex; flex-direction: column; gap: 4px;
+      border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px;
       font-size: 0.84rem; color: var(--muted);
     }
 
@@ -571,7 +543,7 @@
       <div class="section-head">
         <span class="section-eyebrow" id="packages-eyebrow">Paket Pilihan</span>
         <h2 id="packages-title">Rencana Perjalanan Pilihan Spanyol</h2>
-        <p id="packages-desc">Kombinasi kota, hotel, dan jalur AVE yang sudah disusun biar alurnya gampang diikuti. Estimasi di katalog adalah paket darat &amp; hotel (tiket pesawat opsional).</p>
+        <p id="packages-desc">Kombinasi kota, hotel, dan AVE — estimasi paket darat &amp; hotel (pesawat opsional).</p>
       </div>
 
       <div class="market-toolbar">
@@ -828,7 +800,7 @@
     const WISHLIST_KEY = "via_espana_wishlist_v1";
     const PLACEHOLDER_IMG = (label) => "data:image/svg+xml;utf8," + encodeURIComponent(
       `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
-        <rect width="800" height="500" fill="#f1eae0"/>
+        <rect width="800" height="500" fill="#f7f2ea"/>
         <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#16263b" font-family="Georgia,serif" font-size="34">VIA ESPAÑA</text>
         <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#c45d3b" font-family="Segoe UI,sans-serif" font-size="22">${label}</text>
       </svg>`
@@ -882,7 +854,7 @@
         ctaFlight: "Rute Penerbangan",
         packagesEyebrow: "Paket Pilihan",
         packagesTitle: "Rencana Perjalanan Pilihan Spanyol",
-        packagesDesc: "Kombinasi kota, hotel, dan jalur AVE yang sudah disusun biar alurnya gampang diikuti. Estimasi di katalog adalah paket darat & hotel (tiket pesawat opsional).",
+        packagesDesc: "Kombinasi kota, hotel, dan AVE — estimasi paket darat & hotel (pesawat opsional).",
         searchPh: "Cari Madrid, Barcelona, Seville, Granada, pantai, tapas...",
         sortDefault: "Urutkan Estimasi",
         sortLow: "Estimasi: Terendah",
@@ -932,7 +904,7 @@
         ctaFlight: "Flight Routes",
         packagesEyebrow: "Packages",
         packagesTitle: "Curated Spain Itineraries",
-        packagesDesc: "Curated combinations of cities, hotels, and AVE rail for an easy flow. Catalog estimates cover land & hotel packages (flights optional).",
+        packagesDesc: "City, hotel, and AVE pairings — land & hotel estimates (flights optional).",
         searchPh: "Search Madrid, Barcelona, Seville, Granada, coast, tapas...",
         sortDefault: "Sort Estimate",
         sortLow: "Estimate: Low to High",
