@@ -229,8 +229,8 @@
       padding: 13px;
       margin-bottom: 12px;
       display: grid;
-      grid-template-columns: 2fr 1fr auto;
-      gap: 10px;
+      grid-template-columns: minmax(0, 1.8fr) minmax(170px, 0.9fr) auto;
+      gap: 8px;
       align-items: center;
       box-shadow: 0 6px 18px rgba(47, 69, 56, 0.04);
     }
@@ -244,6 +244,18 @@
       color: var(--ink);
       font-size: 0.84rem;
       font-family: inherit;
+    }
+
+    .market-toolbar .search-input,
+    .market-toolbar .sort-select,
+    .market-toolbar .mini-btn {
+      height: 40px;
+      border-radius: 10px;
+      padding: 0 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
     }
 
     .filter-groups {
@@ -433,6 +445,7 @@
       background: var(--surface-2);
     }
     .extra-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+    #dest-svq { object-position: center 72%; }
     .extra-tag {
       position: absolute; top: 10px; left: 10px;
       background: rgba(47, 69, 56, 0.9); color: #f6f2e9; border: 1px solid var(--gold);
@@ -550,7 +563,26 @@
     @media (max-width: 680px) {
       header { flex-wrap: wrap; }
       .nav-links { order: 3; width: 100%; padding-top: 4px; }
-      .market-toolbar { grid-template-columns: 1fr; }
+      .market-toolbar {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding: 10px;
+      }
+      .search-input {
+        grid-column: 1 / -1;
+        height: 38px;
+        font-size: 0.82rem;
+      }
+      .market-toolbar .sort-select,
+      .market-toolbar .mini-btn {
+        height: 38px;
+        font-size: 0.75rem;
+        padding: 0 10px;
+        width: 100%;
+      }
+      .filter-groups { gap: 6px; margin-bottom: 14px; }
+      .filter-group-label { min-width: 42px; font-size: 0.66rem; }
+      .filter-btn { padding: 5px 10px; font-size: 0.74rem; }
       .option-row, .card-actions { grid-template-columns: 1fr; }
       .grid-2-extra { grid-template-columns: 1fr; }
       .flight-banner { aspect-ratio: 16 / 9; max-height: none; }
@@ -1288,7 +1320,7 @@
     function initExtraPhotos() {
       attachGalleryFallback(document.getElementById("dest-bcn"), ["kota-bcn.jpg", "camp nou.jpg"], "Barcelona");
       attachGalleryFallback(document.getElementById("dest-mad"), ["kota-mad.jpg", "bernabue.jpg"], "Madrid");
-      attachGalleryFallback(document.getElementById("dest-svq"), ["kota-svq.jpg", "triana.jpg", "alcazar.jpg"], "Seville");
+      attachGalleryFallback(document.getElementById("dest-svq"), ["triana.jpg", "kota-svq.jpg", "alcazar.jpg"], "Seville");
       attachGalleryFallback(document.getElementById("dest-grx"), ["kota-grx.jpg", "generalife granada.jpg"], "Granada");
       attachGalleryFallback(document.getElementById("cul-flamenco"), ["budaya-flamenco.jpg", "alcazar.jpg"], "Flamenco");
       attachGalleryFallback(document.getElementById("cul-heritage"), ["budaya-heritage.jpg", "masjid cordoba.jpg"], "Heritage");
