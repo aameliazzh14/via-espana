@@ -73,31 +73,31 @@
     header {
       background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
-      padding: 12px 20px;
+      padding: 12px 18px;
       position: sticky;
       top: 0;
       z-index: 30;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       border-bottom: 1px solid var(--line);
     }
 
     .brand { flex-shrink: 0; }
-    .brand h1 { font-size: 1.2rem; letter-spacing: 3.5px; color: var(--navy); }
+    .brand h1 { font-size: 1.15rem; letter-spacing: 2.8px; color: var(--navy); }
     .brand span {
       display: block;
-      font-size: 0.64rem;
+      font-size: 0.62rem;
       color: var(--accent);
-      letter-spacing: 1.5px;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
       font-weight: 700;
     }
 
     .nav-links {
       display: flex;
-      gap: 4px;
+      gap: 2px;
       align-items: center;
       overflow-x: auto;
       scrollbar-width: none;
@@ -106,16 +106,16 @@
     .nav-links a {
       color: var(--ink);
       text-decoration: none;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
-      padding: 6px 9px;
+      padding: 5px 8px;
       border-radius: 999px;
       white-space: nowrap;
       transition: background 0.2s, color 0.2s;
     }
     .nav-links a:hover { background: var(--surface-2); color: var(--accent); }
 
-    .header-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
+    .header-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
 
     .mini-btn {
       background: var(--surface-2);
@@ -133,7 +133,7 @@
       background: var(--terracotta);
       color: #fff;
       border: none;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.78rem;
@@ -331,7 +331,8 @@
       background: #e3d8c6;
     }
     @media (min-width: 740px) {
-      .photo-frame { flex: 1; min-height: 255px; aspect-ratio: auto; }
+      .photo-frame { flex: 1; min-height: 265px; aspect-ratio: auto; }
+      .photo-frame.tall { min-height: 330px; }
     }
     .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
@@ -363,33 +364,33 @@
     .thumb-btn.active { border-color: var(--terracotta); color: var(--navy); font-weight: 700; background: #fff5f1; }
 
     .card-body {
-      padding: 16px 18px;
+      padding: 18px 20px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
     }
     .top-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3px; }
     .tag { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--accent); font-weight: 700; }
     .wish-btn { background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--muted); }
     .wish-btn.active { color: var(--terracotta); }
 
-    .card-title { font-size: 1.06rem; font-weight: 700; margin-bottom: 3px; color: var(--navy); }
-    .card-route { font-size: 0.78rem; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
+    .card-title { font-size: 1.08rem; font-weight: 700; margin-bottom: 3px; color: var(--navy); }
+    .card-route { font-size: 0.78rem; color: var(--accent); font-weight: 600; margin-bottom: 7px; }
     .card-summary {
-      font-size: 0.8rem;
+      font-size: 0.81rem;
       color: var(--muted);
-      padding-bottom: 9px;
+      padding-bottom: 10px;
       border-bottom: 1px dashed var(--line);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
 
-    .meta-pills { display: flex; flex-direction: column; gap: 6px; font-size: 0.8rem; color: var(--muted); line-height: 1.55; }
+    .meta-pills { display: flex; flex-direction: column; gap: 8px; font-size: 0.81rem; color: var(--muted); line-height: 1.6; }
     .meta-pills strong { color: var(--ink); font-weight: 600; margin-right: 4px; }
-    .hotel-sub { font-size: 0.78rem; padding-left: 10px; margin-top: 1px; border-left: 2px solid var(--gold); }
+    .hotel-sub { font-size: 0.79rem; padding-left: 8px; margin-top: 1px; border-left: 2px solid var(--gold); }
 
     .card-footer-stack {
-      padding-top: 11px;
+      padding-top: 12px;
       border-top: 1px dashed var(--line);
       display: flex;
       flex-direction: column;
@@ -408,27 +409,46 @@
     .add-btn { background: var(--terracotta); color: #fff; border: none; padding: 9px 12px; border-radius: 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; }
     .detail-btn { background: var(--surface-2); color: var(--navy); border: 1px solid var(--line); padding: 9px 12px; border-radius: 10px; font-weight: 600; font-size: 0.82rem; cursor: pointer; }
 
-    .grid-2-extra { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .grid-2-extra { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .extra-tile {
-      position: relative; border-radius: 16px; overflow: hidden;
-      aspect-ratio: 4 / 3; border: 1px solid var(--line); background: var(--surface-2);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: 0 6px 18px rgba(47, 69, 56, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
-    .extra-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .extra-frame {
+      position: relative;
+      border-radius: 13px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--surface-2);
+    }
+    .extra-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .extra-tag {
       position: absolute; top: 10px; left: 10px;
-      background: rgba(47, 69, 56, 0.88); color: #f6f2e9; border: 1px solid var(--gold);
+      background: rgba(47, 69, 56, 0.9); color: #f6f2e9; border: 1px solid var(--gold);
       font-size: 0.66rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
       padding: 3px 9px; border-radius: 999px;
     }
-    .extra-caption {
-      position: absolute; inset: auto 0 0 0; padding: 20px 12px 9px;
-      background: linear-gradient(transparent, rgba(47, 69, 56, 0.86));
-      color: #fff; font-size: 0.82rem; font-weight: 600;
+    .extra-meta {
+      padding: 0 4px 4px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
     }
+    .extra-caption { color: var(--navy); font-size: 0.88rem; font-weight: 700; }
+    .extra-sub { color: var(--muted); font-size: 0.76rem; }
 
     .flight-banner {
       position: relative; border-radius: 18px; overflow: hidden;
-      aspect-ratio: 21 / 9; border: 1px solid var(--line); margin-bottom: 14px; background: var(--surface-2);
+      aspect-ratio: 16 / 9; max-height: 360px; width: 100%;
+      border: 1px solid var(--line); margin-bottom: 14px; background: var(--surface-2);
     }
     .flight-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .flight-banner-caption {
@@ -451,15 +471,22 @@
       box-shadow: 0 6px 18px rgba(47, 69, 56, 0.04);
     }
     .info-photo {
-      width: 100%; aspect-ratio: 16 / 10; object-fit: cover;
+      width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
       border-radius: 12px; margin-bottom: 12px; border: 1px solid var(--line); display: block;
     }
 
-    #kuliner .info-card { padding: 12px 14px; }
+    #kuliner .info-card { padding: 10px 12px; }
     #kuliner .info-photo {
       aspect-ratio: 4 / 3;
-      height: 215px;
+      height: 245px;
+      margin-bottom: 9px;
       border-radius: 14px;
+    }
+    #kuliner .info-card h3 { margin-bottom: 4px; }
+
+    #flights .info-photo {
+      aspect-ratio: 4 / 3;
+      height: 230px;
     }
 
     .info-card .card-kicker { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); font-weight: 700; margin-bottom: 4px; display: block; }
@@ -518,7 +545,8 @@
       .nav-links { order: 3; width: 100%; padding-top: 4px; }
       .market-toolbar { grid-template-columns: 1fr; }
       .option-row, .card-actions { grid-template-columns: 1fr; }
-      .flight-banner { aspect-ratio: 16 / 9; }
+      .grid-2-extra { grid-template-columns: 1fr; }
+      .flight-banner { aspect-ratio: 16 / 9; max-height: none; }
     }
   </style>
 </head>
@@ -555,7 +583,7 @@
       <div class="hero-badge" id="hero-badge">Discover Spain, Experience More</div>
       <h2 id="hero-title">Discover the Beauty of Spain.</h2>
       <p id="hero-desc">
-        Contoh biro perjalanan dari Indonesia (CGK → MAD/BCN): pilih kota &amp; hotel, cek jalur pesawat, lalu sambungkan kereta cepat AVE atau kuliner lokal.
+        Rute dari Indonesia (CGK → MAD/BCN): pilih kota &amp; hotel, cek jalur pesawat, lalu sambungkan AVE atau kuliner lokal.
       </p>
       <div class="route-strip">
         <span>CGK → MAD / BCN</span>
@@ -597,25 +625,43 @@
       <div class="section-head">
         <span class="section-eyebrow">Destinasi Spanyol</span>
         <h2>Kota Ikonik Spanyol</h2>
-        <p>Tiga jam dengan AVE atau satu *hop* singkat—setiap kota punya karakter senja yang berbeda.</p>
+        <p>Tiga jam dengan AVE atau satu hop singkat—setiap kota punya karakter senja yang berbeda.</p>
       </div>
       <div class="grid-2-extra">
-        <div class="extra-tile"><span class="extra-tag">BCN</span><img id="dest-bcn" alt="Barcelona" /><div class="extra-caption">Barcelona</div></div>
-        <div class="extra-tile"><span class="extra-tag">MAD</span><img id="dest-mad" alt="Madrid" /><div class="extra-caption">Madrid</div></div>
-        <div class="extra-tile"><span class="extra-tag">SVQ</span><img id="dest-svq" alt="Seville" /><div class="extra-caption">Seville</div></div>
-        <div class="extra-tile"><span class="extra-tag">GRX</span><img id="dest-grx" alt="Granada" /><div class="extra-caption">Granada</div></div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">BCN</span><img id="dest-bcn" alt="Barcelona" /></div>
+          <div class="extra-meta"><span class="extra-caption">Barcelona</span><span class="extra-sub">Gaudí &amp; pesisir</span></div>
+        </div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">MAD</span><img id="dest-mad" alt="Madrid" /></div>
+          <div class="extra-meta"><span class="extra-caption">Madrid</span><span class="extra-sub">Plaza &amp; museum</span></div>
+        </div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">SVQ</span><img id="dest-svq" alt="Seville" /></div>
+          <div class="extra-meta"><span class="extra-caption">Seville</span><span class="extra-sub">Jalan tua &amp; AVE</span></div>
+        </div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">GRX</span><img id="dest-grx" alt="Granada" /></div>
+          <div class="extra-meta"><span class="extra-caption">Granada</span><span class="extra-sub">Alhambra &amp; bukit</span></div>
+        </div>
       </div>
     </section>
 
     <section id="culture-traditions" class="section-block">
       <div class="section-head">
         <span class="section-eyebrow">Budaya &amp; Tradisi</span>
-        <h2>Flamenco, Festival &amp; Warisan</h2>
-        <p>Malam Andalusia, petikan gitar, dan halaman tua yang menyimpan cerita lintas abad.</p>
+        <h2>Flamenco, Arsitektur &amp; Warisan</h2>
+        <p>Malam Andalusia, petikan gitar, dan lengkungan bersejarah yang menyimpan cerita lintas abad.</p>
       </div>
       <div class="grid-2-extra">
-        <div class="extra-tile"><span class="extra-tag">Andalusia</span><img id="cul-flamenco" alt="Flamenco" /><div class="extra-caption">Flamenco Night</div></div>
-        <div class="extra-tile"><span class="extra-tag">Heritage</span><img id="cul-heritage" alt="Córdoba &amp; Toledo" /><div class="extra-caption">Heritage &amp; Festivals</div></div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">Andalusia</span><img id="cul-flamenco" alt="Flamenco" /></div>
+          <div class="extra-meta"><span class="extra-caption">Flamenco Night</span><span class="extra-sub">Tablao &amp; patio</span></div>
+        </div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">Heritage</span><img id="cul-heritage" alt="Córdoba & Toledo Architecture" /></div>
+          <div class="extra-meta"><span class="extra-caption">Moorish &amp; Mosque Architecture</span><span class="extra-sub">Córdoba &amp; Toledo</span></div>
+        </div>
       </div>
     </section>
 
@@ -626,8 +672,14 @@
         <p>Jeda tenang di tepi air jernih setelah menyusuri museum dan gang kota tua.</p>
       </div>
       <div class="grid-2-extra">
-        <div class="extra-tile"><span class="extra-tag">PMI</span><img id="coast-brava" alt="Costa Brava" /><div class="extra-caption">Costa Brava</div></div>
-        <div class="extra-tile"><span class="extra-tag">EAS</span><img id="coast-concha" alt="La Concha" /><div class="extra-caption">La Concha · San Sebastián</div></div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">PMI</span><img id="coast-brava" alt="Costa Brava" /></div>
+          <div class="extra-meta"><span class="extra-caption">Costa Brava</span><span class="extra-sub">Cala &amp; tebing</span></div>
+        </div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">EAS</span><img id="coast-concha" alt="La Concha" /></div>
+          <div class="extra-meta"><span class="extra-caption">La Concha · San Sebastián</span><span class="extra-sub">Teluk &amp; promenade</span></div>
+        </div>
       </div>
     </section>
 
@@ -638,8 +690,14 @@
         <p>Potongan suasana yang paling sering bikin orang ingin segera mengepak koper.</p>
       </div>
       <div class="grid-2-extra">
-        <div class="extra-tile"><span class="extra-tag">Editorial</span><img id="gal-1" alt="Old Town" /><div class="extra-caption">Old Town &amp; Plazas</div></div>
-        <div class="extra-tile"><span class="extra-tag">Golden Hour</span><img id="gal-2" alt="Sunset Coast" /><div class="extra-caption">Golden Hour Coast</div></div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">Editorial</span><img id="gal-1" alt="Old Town" /></div>
+          <div class="extra-meta"><span class="extra-caption">Old Town &amp; Plazas</span><span class="extra-sub">Jalan batu &amp; kafe</span></div>
+        </div>
+        <div class="extra-tile">
+          <div class="extra-frame"><span class="extra-tag">Golden Hour</span><img id="gal-2" alt="Sunset Coast" /></div>
+          <div class="extra-meta"><span class="extra-caption">Golden Hour Coast</span><span class="extra-sub">Langit sore Mediterania</span></div>
+        </div>
       </div>
     </section>
 
@@ -878,7 +936,7 @@
         cartBtn: (n) => `Booking (<span id="cart-count">${n}</span>)`,
         badge: "Discover Spain, Experience More",
         heroTitle: "Discover the Beauty of Spain.",
-        heroDesc: "Contoh biro perjalanan dari Indonesia (CGK → MAD/BCN): pilih kota & hotel, cek jalur pesawat, lalu sambungkan kereta cepat AVE atau kuliner lokal.",
+        heroDesc: "Rute dari Indonesia (CGK → MAD/BCN): pilih kota & hotel, cek jalur pesawat, lalu sambungkan AVE atau kuliner lokal.",
         cta: "Lihat Paket",
         ctaFlight: "Rute Penerbangan",
         packagesEyebrow: "Paket Pilihan",
@@ -900,9 +958,9 @@
         paxLabel: "Jumlah Tamu",
         addPlan: "+ Booking",
         itinerary: "Itinerary",
-        hotelLbl: "Menginap:",
+        hotelLbl: "Stay:",
         areaLbl: "Area & Kamar:",
-        restoLbl: "Rasa lokal:",
+        restoLbl: "Table:",
         flightLbl: "Akses:",
         arrivalLbl: "Kedatangan:",
         historyLbl: "Warisan:",
@@ -928,7 +986,7 @@
         cartBtn: (n) => `Booking (<span id="cart-count">${n}</span>)`,
         badge: "Discover Spain, Experience More",
         heroTitle: "Discover the Beauty of Spain.",
-        heroDesc: "Sample travel planner from Indonesia (CGK → MAD/BCN): pick cities & hotels, check flight routes, and connect AVE rail or local dining.",
+        heroDesc: "Routes from Indonesia (CGK → MAD/BCN): pick cities & hotels, check flights, and connect AVE rail or local dining.",
         cta: "Explore Packages",
         ctaFlight: "Flight Routes",
         packagesEyebrow: "Packages",
@@ -952,7 +1010,7 @@
         itinerary: "Itinerary",
         hotelLbl: "Stay:",
         areaLbl: "Area & Room:",
-        restoLbl: "Local taste:",
+        restoLbl: "Table:",
         flightLbl: "Access:",
         arrivalLbl: "Arrival:",
         historyLbl: "Heritage:",
@@ -976,7 +1034,7 @@
 
     const paket = [
       {
-        id: 1, dest: "Madrid", tags: ["Madrid", "Kultur", "Kuliner"], badge: "MAD Gateway",
+        id: 1, dest: "Madrid", tags: ["Madrid", "Kultur", "Kuliner"], badge: "MAD Gateway", tallPhoto: true,
         ringkas: "3H2M · Malam di Salamanca, tur Bernabéu & senja Prado.",
         ringkasEn: "3D2N · Salamanca evenings, Bernabéu tour & Prado sunset.",
         nama: "Santiago Bernabéu & Madrid Royal Stay",
@@ -998,7 +1056,7 @@
         itineraryEn: ["Day 1: Arrive at MAD & check-in.", "Day 2: Bernabéu & Prado.", "Day 3: Royal Palace & check-out."]
       },
       {
-        id: 2, dest: "Barcelona", tags: ["Barcelona", "Kultur", "Kuliner"], badge: "BCN Gateway",
+        id: 2, dest: "Barcelona", tags: ["Barcelona", "Kultur", "Kuliner"], badge: "BCN Gateway", tallPhoto: true,
         ringkas: "3H2M · Camp Nou, Sagrada Família & angin Barceloneta.",
         ringkasEn: "3D2N · Camp Nou, Sagrada Família & Barceloneta breeze.",
         nama: "Spotify Camp Nou & Gaudí Masterpiece",
@@ -1020,7 +1078,7 @@
         itineraryEn: ["Day 1: Arrive at BCN & check-in.", "Day 2: Camp Nou & Sagrada Família.", "Day 3: Park Güell & check-out."]
       },
       {
-        id: 6, dest: "Seville", tags: ["Seville", "Kultur", "Kuliner"], badge: "AVE ~2,5 Jam",
+        id: 6, dest: "Seville", tags: ["Seville", "Kultur", "Kuliner"], badge: "AVE ~2,5 Jam", tallPhoto: false,
         ringkas: "3H2M · Meluncur dengan AVE, Real Alcázar & flamenco malam.",
         ringkasEn: "3D2N · Glide on AVE, Real Alcázar & evening flamenco.",
         nama: "Seville Alcázar & Flamenco Edit",
@@ -1042,7 +1100,7 @@
         itineraryEn: ["Day 1: AVE to Seville.", "Day 2: Alcázar & flamenco.", "Day 3: Triana tapas & check-out."]
       },
       {
-        id: 7, dest: "Granada", tags: ["Granada", "Kultur", "Kuliner"], badge: "GRX / Rail",
+        id: 7, dest: "Granada", tags: ["Granada", "Kultur", "Kuliner"], badge: "GRX / Rail", tallPhoto: true,
         ringkas: "3H2M · Siluet Alhambra, gang Albaicín & taman Generalife.",
         ringkasEn: "3D2N · Alhambra silhouettes, Albaicín lanes & Generalife.",
         nama: "Granada Alhambra & Albaicín Edit",
@@ -1064,7 +1122,7 @@
         itineraryEn: ["Day 1: Granada check-in.", "Day 2: Alhambra & Generalife.", "Day 3: Albaicín & check-out."]
       },
       {
-        id: 8, dest: "Pantai", tags: ["Pantai", "Kuliner"], badge: "PMI / Coast",
+        id: 8, dest: "Pantai", tags: ["Pantai", "Kuliner"], badge: "PMI / Coast", tallPhoto: false,
         ringkas: "3H2M · Short hop ke Mallorca, cala jernih & meja tepi laut.",
         ringkasEn: "3D2N · Short hop to Mallorca, clear coves & seaside tables.",
         nama: "Costa Brava & Mallorca Escape",
@@ -1086,7 +1144,7 @@
         itineraryEn: ["Day 1: BCN–PMI flight.", "Day 2: Cove boat hop.", "Day 3: Seaside breakfast & check-out."]
       },
       {
-        id: 9, dest: "Kuliner", tags: ["Kuliner", "Madrid", "Barcelona"], badge: "MAD + AVE → BCN",
+        id: 9, dest: "Kuliner", tags: ["Kuliner", "Madrid", "Barcelona"], badge: "MAD + AVE → BCN", tallPhoto: false,
         ringkas: "3H2M · Open-jaw Madrid–Barcelona, bodega & churros hangat.",
         ringkasEn: "3D2N · Open-jaw Madrid–Barcelona, bodegas & warm churros.",
         nama: "Madrid & Barcelona Tapas Trail",
@@ -1108,7 +1166,7 @@
         itineraryEn: ["Day 1: Madrid tapas walk.", "Day 2: AVE to Barcelona.", "Day 3: Churros & check-out."]
       },
       {
-        id: 10, dest: "Córdoba", tags: ["Córdoba", "Kultur", "Kuliner"], badge: "AVE Stop",
+        id: 10, dest: "Córdoba", tags: ["Córdoba", "Kultur", "Kuliner"], badge: "AVE Stop", tallPhoto: false,
         ringkas: "3H2M · Arkade Mezquita, Jembatan Romawi & patio berbunga.",
         ringkasEn: "3D2N · Mezquita arches, Roman Bridge & flower patios.",
         nama: "Córdoba Mezquita & Patio Edit",
@@ -1130,7 +1188,7 @@
         itineraryEn: ["Day 1: Check-in & Roman Bridge.", "Day 2: Mezquita & Judería.", "Day 3: Patio breakfast & continue."]
       },
       {
-        id: 11, dest: "Valencia", tags: ["Valencia", "Pantai", "Kuliner"], badge: "VLC / Rail",
+        id: 11, dest: "Valencia", tags: ["Valencia", "Pantai", "Kuliner"], badge: "VLC / Rail", tallPhoto: false,
         ringkas: "3H2M · Paella autentik, taman Turia & garis pantai cerah.",
         ringkasEn: "3D2N · Authentic paella, Turia gardens & sunny coast.",
         nama: "Valencia Paella & Turia Coast",
@@ -1152,7 +1210,7 @@
         itineraryEn: ["Day 1: Check-in & paella.", "Day 2: Turia & coast.", "Day 3: Coffee & check-out."]
       },
       {
-        id: 12, dest: "Toledo", tags: ["Toledo", "Kultur"], badge: "Base MAD",
+        id: 12, dest: "Toledo", tags: ["Toledo", "Kultur"], badge: "Base MAD", tallPhoto: false,
         ringkas: "3H2M · Jeda singkat dari Madrid, bukit tua & katedral.",
         ringkasEn: "3D2N · Escape from Madrid, hilltop lanes & cathedral.",
         nama: "Toledo Old Town & Cristo de la Luz",
@@ -1174,7 +1232,7 @@
         itineraryEn: ["Day 1: Toledo check-in.", "Day 2: Cristo de la Luz & old town.", "Day 3: Breakfast & return."]
       },
       {
-        id: 13, dest: "San Sebastián", tags: ["San Sebastián", "Pantai", "Kuliner"], badge: "EAS / BIO",
+        id: 13, dest: "San Sebastián", tags: ["San Sebastián", "Pantai", "Kuliner"], badge: "EAS / BIO", tallPhoto: false,
         ringkas: "3H2M · Teluk La Concha, Parte Vieja & pintxos hopping.",
         ringkasEn: "3D2N · La Concha bay, Parte Vieja & pintxos.",
         nama: "San Sebastián La Concha & Pintxos",
@@ -1221,23 +1279,23 @@
     }
 
     function initExtraPhotos() {
-      attachGalleryFallback(document.getElementById("dest-bcn"), ["kota-bcn.jpg"], "Barcelona");
-      attachGalleryFallback(document.getElementById("dest-mad"), ["kota-mad.jpg"], "Madrid");
-      attachGalleryFallback(document.getElementById("dest-svq"), ["kota-svq.jpg"], "Seville");
-      attachGalleryFallback(document.getElementById("dest-grx"), ["kota-grx.jpg"], "Granada");
-      attachGalleryFallback(document.getElementById("cul-flamenco"), ["budaya-flamenco.jpg"], "Flamenco");
-      attachGalleryFallback(document.getElementById("cul-heritage"), ["budaya-heritage.jpg"], "Heritage");
-      attachGalleryFallback(document.getElementById("coast-brava"), ["pantai-brava.jpg"], "Costa Brava");
-      attachGalleryFallback(document.getElementById("coast-concha"), ["panatai-concha.jpg"], "La Concha");
-      attachGalleryFallback(document.getElementById("gal-1"), ["galeri-plaza.jpg"], "Old Town");
-      attachGalleryFallback(document.getElementById("gal-2"), ["galeri-senja.jpg"], "Sunset Coast");
+      attachGalleryFallback(document.getElementById("dest-bcn"), ["kota-bcn.jpg", "camp nou.jpg"], "Barcelona");
+      attachGalleryFallback(document.getElementById("dest-mad"), ["kota-mad.jpg", "bernabue.jpg"], "Madrid");
+      attachGalleryFallback(document.getElementById("dest-svq"), ["kota-svq.jpg", "triana.jpg", "alcazar.jpg"], "Seville");
+      attachGalleryFallback(document.getElementById("dest-grx"), ["kota-grx.jpg", "generalife granada.jpg"], "Granada");
+      attachGalleryFallback(document.getElementById("cul-flamenco"), ["budaya-flamenco.jpg", "alcazar.jpg"], "Flamenco");
+      attachGalleryFallback(document.getElementById("cul-heritage"), ["budaya-heritage.jpg", "masjid cordoba.jpg"], "Heritage");
+      attachGalleryFallback(document.getElementById("coast-brava"), ["pantai-brava.jpg", "costa brava.jpg"], "Costa Brava");
+      attachGalleryFallback(document.getElementById("coast-concha"), ["panatai-concha.jpg", "la concha.jpg"], "La Concha");
+      attachGalleryFallback(document.getElementById("gal-1"), ["galeri-plaza.jpg", "masjid toledo.jpg"], "Old Town");
+      attachGalleryFallback(document.getElementById("gal-2"), ["galeri-senja.jpg", "valencia art.jpg"], "Sunset Coast");
       attachGalleryFallback(document.getElementById("cul-tapas"), ["tapas.jpg"], "Tapas");
       attachGalleryFallback(document.getElementById("cul-paella"), ["paella.jpg"], "Paella");
       attachGalleryFallback(document.getElementById("cul-churros"), ["churros.jpg"], "Churros");
-      attachGalleryFallback(document.getElementById("flight-hero-img"), ["flight-hero.jpg", "flight-hero.jpg"], "CGK to Spain");
-      attachGalleryFallback(document.getElementById("flight-card-1"), ["flight-transit.jpg"], "MAD / BCN Route");
-      attachGalleryFallback(document.getElementById("flight-card-2"), ["flight-ave.jpg"], "AVE Rail");
-      attachGalleryFallback(document.getElementById("flight-card-3"), ["flight-hop.jpg"], "PMI / EAS Hop");
+      attachGalleryFallback(document.getElementById("flight-hero-img"), ["flight-hero.jpg", "bernabue.jpg", "camp nou.jpg"], "CGK to Spain");
+      attachGalleryFallback(document.getElementById("flight-card-1"), ["flight-transit.jpg", "hotel madrid.jpg"], "MAD / BCN Route");
+      attachGalleryFallback(document.getElementById("flight-card-2"), ["flight-ave.jpg", "hotel seville.jpg"], "AVE Rail");
+      attachGalleryFallback(document.getElementById("flight-card-3"), ["flight-hop.jpg", "costa brava.jpg"], "PMI / EAS Hop");
     }
 
     function formatHotelMeta(item, t) {
@@ -1407,7 +1465,7 @@
         card.className = "card";
         card.innerHTML = `
           <div class="card-media">
-            <div class="photo-frame" onclick="bukaDetail(${item.id})">
+            <div class="photo-frame ${item.tallPhoto ? "tall" : ""}" onclick="bukaDetail(${item.id})">
               <span class="promo-chip">${item.badge}</span>
               <img id="card-img-${item.id}" alt="${item.nama} - ${fotoAktif.label}" />
             </div>
