@@ -331,7 +331,13 @@
       background: #e3d8c6;
     }
     @media (min-width: 740px) {
-      .photo-frame { flex: 1; min-height: 265px; aspect-ratio: auto; }
+      .photo-frame,
+      .photo-frame.tall {
+        flex: 0 0 265px;
+        height: 265px;
+        min-height: 265px;
+        aspect-ratio: auto;
+      }
     }
     .photo-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
 
@@ -446,7 +452,7 @@
 
     .flight-banner {
       position: relative; border-radius: 18px; overflow: hidden;
-      aspect-ratio: 16 / 9; max-height: 360px; width: 100%;
+      aspect-ratio: 16 / 9; max-height: 320px; width: 100%;
       border: 1px solid var(--line); margin-bottom: 14px; background: var(--surface-2);
     }
     .flight-banner img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
@@ -484,8 +490,8 @@
     #kuliner .info-card h3 { margin-bottom: 4px; }
 
     #flights .info-photo {
-      aspect-ratio: 4 / 3;
-      height: 215px;
+      aspect-ratio: 16 / 10;
+      height: 185px;
       object-fit: cover;
       object-position: center;
     }
@@ -565,10 +571,10 @@
     </div>
     <nav class="nav-links" aria-label="Navigasi utama">
       <a href="#katalog">Paket</a>
-      <a href="#spain-destinations">Destinasi</a>
-      <a href="#culture-traditions">Budaya</a>
+      <a href="#spain-destinations">Cities</a>
+      <a href="#culture-traditions">Culture</a>
       <a href="#beach-coastal">Coast</a>
-      <a href="#travel-gallery">Galeri</a>
+      <a href="#travel-gallery">Gallery</a>
       <a href="#kuliner">Kuliner</a>
       <a href="#flights">Penerbangan</a>
       <a href="#contact">Kontak</a>
@@ -584,7 +590,7 @@
       <div class="hero-badge" id="hero-badge">Discover Spain, Experience More</div>
       <h2 id="hero-title">Discover the Beauty of Spain.</h2>
       <p id="hero-desc">
-        Kurasi rute dari Indonesia (CGK → MAD/BCN): pilih kota, hotel, AVE, dan meja makan lokal.
+        Rute keberangkatan dari Indonesia (CGK → MAD/BCN): kota, hotel, AVE, dan meja makan lokal.
       </p>
       <div class="route-strip">
         <span>CGK → MAD / BCN</span>
@@ -624,35 +630,35 @@
 
     <section id="spain-destinations" class="section-block">
       <div class="section-head">
-        <span class="section-eyebrow">Destinasi Spanyol</span>
-        <h2>Kota Ikonik Spanyol</h2>
-        <p>Tiga jam dengan AVE atau satu hop singkat—setiap kota punya karakter senja yang berbeda.</p>
+        <span class="section-eyebrow">Spanish Destinations</span>
+        <h2>Iconic Spanish Cities</h2>
+        <p>Three hours by AVE or one short hop—each city carries a different dusk.</p>
       </div>
       <div class="grid-2-extra">
         <div class="extra-tile">
           <div class="extra-frame"><span class="extra-tag">BCN</span><img id="dest-bcn" alt="Barcelona" /></div>
-          <div class="extra-meta"><span class="extra-caption">Barcelona</span><span class="extra-sub">Interior &amp; arsitektur</span></div>
+          <div class="extra-meta"><span class="extra-caption">Barcelona</span><span class="extra-sub">Interiors &amp; architecture</span></div>
         </div>
         <div class="extra-tile">
           <div class="extra-frame"><span class="extra-tag">MAD</span><img id="dest-mad" alt="Madrid" /></div>
-          <div class="extra-meta"><span class="extra-caption">Madrid</span><span class="extra-sub">Jalan kota &amp; arsitektur</span></div>
+          <div class="extra-meta"><span class="extra-caption">Madrid</span><span class="extra-sub">City streets &amp; architecture</span></div>
         </div>
         <div class="extra-tile">
           <div class="extra-frame"><span class="extra-tag">SVQ</span><img id="dest-svq" alt="Seville" /></div>
-          <div class="extra-meta"><span class="extra-caption">Seville</span><span class="extra-sub">Jalan tua &amp; AVE</span></div>
+          <div class="extra-meta"><span class="extra-caption">Seville</span><span class="extra-sub">Old lanes &amp; AVE</span></div>
         </div>
         <div class="extra-tile">
           <div class="extra-frame"><span class="extra-tag">GRX</span><img id="dest-grx" alt="Granada" /></div>
-          <div class="extra-meta"><span class="extra-caption">Granada</span><span class="extra-sub">Senja &amp; bukit</span></div>
+          <div class="extra-meta"><span class="extra-caption">Granada</span><span class="extra-sub">Dusk &amp; hills</span></div>
         </div>
       </div>
     </section>
 
     <section id="culture-traditions" class="section-block">
       <div class="section-head">
-        <span class="section-eyebrow">Budaya &amp; Tradisi</span>
-        <h2>Flamenco, Arsitektur &amp; Warisan</h2>
-        <p>Malam Andalusia, petikan gitar, dan lengkungan bersejarah yang menyimpan cerita lintas abad.</p>
+        <span class="section-eyebrow">Culture &amp; Traditions</span>
+        <h2>Flamenco, Architecture &amp; Heritage</h2>
+        <p>Andalusian nights, guitar strings, and historic arches across centuries.</p>
       </div>
       <div class="grid-2-extra">
         <div class="extra-tile">
@@ -686,18 +692,18 @@
 
     <section id="travel-gallery" class="section-block">
       <div class="section-head">
-        <span class="section-eyebrow">Galeri</span>
-        <h2>Cuplikan Perjalanan</h2>
-        <p>Potongan suasana yang paling sering bikin orang ingin segera mengepak koper.</p>
+        <span class="section-eyebrow">Gallery</span>
+        <h2>Travel Snapshots</h2>
+        <p>Snapshots that make packing feel urgent.</p>
       </div>
       <div class="grid-2-extra">
         <div class="extra-tile">
           <div class="extra-frame"><span class="extra-tag">Editorial</span><img id="gal-1" alt="Old Town" /></div>
-          <div class="extra-meta"><span class="extra-caption">Old Town &amp; Plazas</span><span class="extra-sub">Jalan batu &amp; kafe</span></div>
+          <div class="extra-meta"><span class="extra-caption">Old Town &amp; Plazas</span><span class="extra-sub">Cobblestones &amp; cafés</span></div>
         </div>
         <div class="extra-tile">
           <div class="extra-frame"><span class="extra-tag">Golden Hour</span><img id="gal-2" alt="Sunset Coast" /></div>
-          <div class="extra-meta"><span class="extra-caption">Golden Hour Coast</span><span class="extra-sub">Langit sore &amp; tepi laut</span></div>
+          <div class="extra-meta"><span class="extra-caption">Golden Hour Coast</span><span class="extra-sub">Evening sky &amp; shore</span></div>
         </div>
       </div>
     </section>
@@ -937,7 +943,7 @@
         cartBtn: (n) => `Booking (<span id="cart-count">${n}</span>)`,
         badge: "Discover Spain, Experience More",
         heroTitle: "Discover the Beauty of Spain.",
-        heroDesc: "Kurasi rute dari Indonesia (CGK → MAD/BCN): pilih kota, hotel, AVE, dan meja makan lokal.",
+        heroDesc: "Rute keberangkatan dari Indonesia (CGK → MAD/BCN): kota, hotel, AVE, dan meja makan lokal.",
         cta: "Lihat Paket",
         ctaFlight: "Rute Penerbangan",
         packagesEyebrow: "Paket Pilihan",
@@ -987,7 +993,7 @@
         cartBtn: (n) => `Booking (<span id="cart-count">${n}</span>)`,
         badge: "Discover Spain, Experience More",
         heroTitle: "Discover the Beauty of Spain.",
-        heroDesc: "Curated routes from Indonesia (CGK → MAD/BCN): choose cities, hotels, AVE rail, and local tables.",
+        heroDesc: "Curated routes from Indonesia (CGK → MAD/BCN): cities, hotels, AVE rail, and local tables.",
         cta: "Explore Packages",
         ctaFlight: "Flight Routes",
         packagesEyebrow: "Packages",
@@ -1287,7 +1293,7 @@
       attachGalleryFallback(document.getElementById("cul-flamenco"), ["budaya-flamenco.jpg", "alcazar.jpg"], "Flamenco");
       attachGalleryFallback(document.getElementById("cul-heritage"), ["budaya-heritage.jpg", "masjid cordoba.jpg"], "Heritage");
       attachGalleryFallback(document.getElementById("coast-brava"), ["pantai-brava.jpg", "costa brava.jpg"], "Costa Brava");
-      attachGalleryFallback(document.getElementById("coast-concha"), ["panatai-concha.jpg", "la concha.jpg"], "La Concha");
+      attachGalleryFallback(document.getElementById("coast-concha"), ["pantai-concha.jpg", "la concha.jpg"], "La Concha");
       attachGalleryFallback(document.getElementById("gal-1"), ["galeri-plaza.jpg", "masjid toledo.jpg"], "Old Town");
       attachGalleryFallback(document.getElementById("gal-2"), ["galeri-senja.jpg", "valencia art.jpg"], "Sunset Coast");
       attachGalleryFallback(document.getElementById("cul-tapas"), ["tapas.jpg"], "Tapas");
